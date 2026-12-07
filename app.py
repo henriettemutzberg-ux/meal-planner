@@ -8,6 +8,7 @@ Kalorien- und Proteinziele haben oberste Priorität:
 Start:  python -m streamlit run app.py   (streamlit >= 1.67)
 """
 import json
+import streamlit as st
 from datetime import date, timedelta
 from pathlib import Path
 
