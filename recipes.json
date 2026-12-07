@@ -1,0 +1,7268 @@
+{
+  "allergen_vokabular": [
+    "gluten",
+    "milch",
+    "ei",
+    "nuesse",
+    "erdnuss",
+    "soja",
+    "fisch",
+    "sesam",
+    "senf",
+    "sulfite"
+  ],
+  "rezepte": [
+    {
+      "id": "f1",
+      "name": "Overnight Oats mit Beeren",
+      "meal": "breakfast",
+      "diet": "vegan",
+      "time": 10,
+      "calories": 420,
+      "protein": 15,
+      "carbs": 62,
+      "fat": 11,
+      "fiber": 9,
+      "iron": 3.2,
+      "vitc": 12,
+      "calcium": 180,
+      "price": 1.1,
+      "allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "schnell",
+        "suess",
+        "meal-prep",
+        "high-fiber"
+      ],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Haferflocken",
+          "amount": 50,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 30,
+          "max_amount": 100,
+          "step": 10,
+          "kcal_per_unit": 3.7,
+          "protein_per_unit": 0.13,
+          "food_id": "haferflocken"
+        },
+        {
+          "name": "Haferdrink",
+          "amount": 200,
+          "unit": "ml",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "haferdrink"
+        },
+        {
+          "name": "TK-Beeren",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Gefrierschrank",
+          "role": "fixed_fruit",
+          "food_id": "tk-beeren"
+        },
+        {
+          "name": "Chiasamen",
+          "amount": 10,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "chiasamen"
+        }
+      ],
+      "steps": [
+        "Abends alles in ein Glas schichten und verrühren.",
+        "Über Nacht im Kühlschrank ziehen lassen."
+      ],
+      "meal_style": "breakfast_bowl",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Haferflocken",
+        "Haferdrink",
+        "TK-Beeren"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "f2",
+      "name": "Porridge mit Apfel & Zimt",
+      "meal": "breakfast",
+      "diet": "vegan",
+      "time": 10,
+      "calories": 380,
+      "protein": 12,
+      "carbs": 65,
+      "fat": 9,
+      "fiber": 8,
+      "iron": 2.8,
+      "vitc": 8,
+      "calcium": 200,
+      "price": 0.7,
+      "allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "schnell",
+        "suess",
+        "warm",
+        "budget"
+      ],
+      "emoji": "🍎",
+      "ingredients": [
+        {
+          "name": "Haferflocken",
+          "amount": 60,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 30,
+          "max_amount": 120,
+          "step": 10,
+          "kcal_per_unit": 3.7,
+          "protein_per_unit": 0.13,
+          "food_id": "haferflocken"
+        },
+        {
+          "name": "Haferdrink",
+          "amount": 250,
+          "unit": "ml",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "haferdrink"
+        },
+        {
+          "name": "Apfel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 180,
+          "food_id": "apfel"
+        },
+        {
+          "name": "Zimt",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "zimt"
+        }
+      ],
+      "steps": [
+        "Haferflocken mit Haferdrink aufkochen, 3 Minuten quellen lassen.",
+        "Geriebenen Apfel und Zimt unterrühren."
+      ],
+      "meal_style": "breakfast_bowl",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Haferflocken",
+        "Haferdrink",
+        "Apfel"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f3",
+      "name": "Rührei mit Vollkornbrot",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 12,
+      "calories": 400,
+      "protein": 24,
+      "carbs": 30,
+      "fat": 20,
+      "fiber": 6,
+      "iron": 3.0,
+      "vitc": 5,
+      "calcium": 120,
+      "price": 1.2,
+      "allergens": [
+        "gluten",
+        "ei",
+        "milch"
+      ],
+      "tags": [
+        "herzhaft",
+        "schnell",
+        "high-protein",
+        "warm"
+      ],
+      "emoji": "🍳",
+      "ingredients": [
+        {
+          "name": "Eier",
+          "amount": 3,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 2,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Vollkornbrot",
+          "amount": 2,
+          "unit": "Scheiben",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 95,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "vollkornbrot"
+        },
+        {
+          "name": "Butter",
+          "amount": 10,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "butter"
+        },
+        {
+          "name": "Schnittlauch",
+          "amount": 1,
+          "unit": "Bund",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "schnittlauch"
+        }
+      ],
+      "steps": [
+        "Eier verquirlen und in Butter bei mittlerer Hitze stocken lassen.",
+        "Mit Vollkornbrot und Schnittlauch servieren."
+      ],
+      "meal_style": "sandwich",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Eier",
+        "Vollkornbrot",
+        "Butter"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f4",
+      "name": "Joghurt mit Obst & Nüssen",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 5,
+      "calories": 430,
+      "protein": 20,
+      "carbs": 40,
+      "fat": 20,
+      "fiber": 7,
+      "iron": 2.5,
+      "vitc": 30,
+      "calcium": 250,
+      "price": 1.3,
+      "allergens": [
+        "milch",
+        "nuesse"
+      ],
+      "tags": [
+        "schnell",
+        "suess",
+        "high-protein"
+      ],
+      "emoji": "🥛",
+      "ingredients": [
+        {
+          "name": "Naturjoghurt",
+          "amount": 250,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 150,
+          "max_amount": 500,
+          "step": 25,
+          "kcal_per_unit": 0.62,
+          "protein_per_unit": 0.036,
+          "food_id": "naturjoghurt"
+        },
+        {
+          "name": "Banane",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "banane"
+        },
+        {
+          "name": "Walnüsse",
+          "amount": 20,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_fat",
+          "min_amount": 10,
+          "max_amount": 30,
+          "step": 5,
+          "kcal_per_unit": 6.54,
+          "protein_per_unit": 0.15,
+          "food_id": "walnüsse"
+        },
+        {
+          "name": "Honig",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "honig"
+        }
+      ],
+      "steps": [
+        "Joghurt in eine Schüssel geben.",
+        "Banane in Scheiben schneiden, mit Nüssen und Honig toppen."
+      ],
+      "meal_style": "breakfast_bowl",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Naturjoghurt",
+        "Banane",
+        "Walnüsse"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f5",
+      "name": "Smoothie Bowl",
+      "meal": "breakfast",
+      "diet": "vegan",
+      "time": 8,
+      "calories": 350,
+      "protein": 10,
+      "carbs": 60,
+      "fat": 9,
+      "fiber": 10,
+      "iron": 3.0,
+      "vitc": 45,
+      "calcium": 150,
+      "price": 1.6,
+      "allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "schnell",
+        "suess",
+        "kalt"
+      ],
+      "emoji": "🫐",
+      "ingredients": [
+        {
+          "name": "TK-Beeren",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Gefrierschrank",
+          "role": "fixed_fruit",
+          "food_id": "tk-beeren"
+        },
+        {
+          "name": "Banane",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "banane"
+        },
+        {
+          "name": "Haferdrink",
+          "amount": 100,
+          "unit": "ml",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "haferdrink"
+        },
+        {
+          "name": "Haferflocken",
+          "amount": 30,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 20,
+          "max_amount": 60,
+          "step": 10,
+          "kcal_per_unit": 3.7,
+          "protein_per_unit": 0.13,
+          "food_id": "haferflocken"
+        }
+      ],
+      "steps": [
+        "Beeren, Banane und Haferdrink glatt pürieren.",
+        "In eine Schüssel füllen und mit Toppings garnieren."
+      ],
+      "meal_style": "breakfast_bowl",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "TK-Beeren",
+        "Banane",
+        "Haferdrink"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f6",
+      "name": "Avocado-Toast mit Tomate",
+      "meal": "breakfast",
+      "diet": "vegan",
+      "time": 8,
+      "calories": 380,
+      "protein": 10,
+      "carbs": 35,
+      "fat": 22,
+      "fiber": 9,
+      "iron": 2.0,
+      "vitc": 15,
+      "calcium": 60,
+      "price": 1.5,
+      "allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "schnell",
+        "herzhaft"
+      ],
+      "emoji": "🥑",
+      "ingredients": [
+        {
+          "name": "Vollkornbrot",
+          "amount": 2,
+          "unit": "Scheiben",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 95,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "vollkornbrot"
+        },
+        {
+          "name": "Avocado",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "avocado"
+        },
+        {
+          "name": "Tomate",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "tomate"
+        },
+        {
+          "name": "Zitrone",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 90,
+          "food_id": "zitrone"
+        }
+      ],
+      "steps": [
+        "Brot toasten.",
+        "Avocado zerdrücken, mit Zitronensaft würzen, auf dem Brot verteilen, Tomate auflegen."
+      ],
+      "meal_style": "sandwich",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Vollkornbrot",
+        "Avocado",
+        "Tomate"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f7",
+      "name": "Erdnussbutter-Bananen-Toast",
+      "meal": "breakfast",
+      "diet": "vegan",
+      "time": 5,
+      "calories": 450,
+      "protein": 15,
+      "carbs": 55,
+      "fat": 20,
+      "fiber": 7,
+      "iron": 3.0,
+      "vitc": 10,
+      "calcium": 80,
+      "price": 0.9,
+      "allergens": [
+        "gluten",
+        "erdnuss"
+      ],
+      "tags": [
+        "schnell",
+        "suess",
+        "budget",
+        "high-protein"
+      ],
+      "emoji": "🍌",
+      "ingredients": [
+        {
+          "name": "Vollkornbrot",
+          "amount": 2,
+          "unit": "Scheiben",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 95,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "vollkornbrot"
+        },
+        {
+          "name": "Erdnussbutter",
+          "amount": 20,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_fat",
+          "min_amount": 10,
+          "max_amount": 30,
+          "step": 5,
+          "kcal_per_unit": 5.9,
+          "protein_per_unit": 0.25,
+          "food_id": "erdnussbutter"
+        },
+        {
+          "name": "Banane",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "banane"
+        }
+      ],
+      "steps": [
+        "Brot toasten und mit Erdnussbutter bestreichen.",
+        "Banane in Scheiben darauflegen."
+      ],
+      "meal_style": "sandwich",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Vollkornbrot",
+        "Erdnussbutter",
+        "Banane"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f8",
+      "name": "Skyr-Bowl mit Haferflocken & Beeren",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 5,
+      "calories": 380,
+      "protein": 35,
+      "carbs": 45,
+      "fat": 8,
+      "fiber": 8,
+      "iron": 2.5,
+      "vitc": 15,
+      "calcium": 300,
+      "price": 1.5,
+      "allergens": [
+        "milch",
+        "gluten"
+      ],
+      "tags": [
+        "schnell",
+        "suess",
+        "high-protein"
+      ],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Skyr",
+          "amount": 250,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 150,
+          "max_amount": 500,
+          "step": 25,
+          "kcal_per_unit": 0.63,
+          "protein_per_unit": 0.11,
+          "food_id": "skyr"
+        },
+        {
+          "name": "Haferflocken",
+          "amount": 40,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 20,
+          "max_amount": 80,
+          "step": 10,
+          "kcal_per_unit": 3.7,
+          "protein_per_unit": 0.13,
+          "food_id": "haferflocken"
+        },
+        {
+          "name": "TK-Beeren",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Gefrierschrank",
+          "role": "fixed_fruit",
+          "food_id": "tk-beeren"
+        },
+        {
+          "name": "Honig",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "honig"
+        }
+      ],
+      "steps": [
+        "Skyr in eine Schüssel geben.",
+        "Mit Haferflocken, Beeren und Honig toppen."
+      ],
+      "meal_style": "breakfast_bowl",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Skyr",
+        "Haferflocken",
+        "TK-Beeren"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f9",
+      "name": "Protein-Porridge mit Skyr",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 10,
+      "calories": 450,
+      "protein": 32,
+      "carbs": 55,
+      "fat": 10,
+      "fiber": 9,
+      "iron": 3.0,
+      "vitc": 10,
+      "calcium": 280,
+      "price": 1.4,
+      "allergens": [
+        "gluten",
+        "milch"
+      ],
+      "tags": [
+        "warm",
+        "suess",
+        "high-protein"
+      ],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Haferflocken",
+          "amount": 60,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 30,
+          "max_amount": 120,
+          "step": 10,
+          "kcal_per_unit": 3.7,
+          "protein_per_unit": 0.13,
+          "food_id": "haferflocken"
+        },
+        {
+          "name": "Haferdrink",
+          "amount": 200,
+          "unit": "ml",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "haferdrink"
+        },
+        {
+          "name": "Skyr",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 75,
+          "max_amount": 300,
+          "step": 25,
+          "kcal_per_unit": 0.63,
+          "protein_per_unit": 0.11,
+          "food_id": "skyr"
+        },
+        {
+          "name": "Banane",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "banane"
+        }
+      ],
+      "steps": [
+        "Haferflocken mit Haferdrink kochen.",
+        "Vom Herd nehmen, Skyr unterrühren, mit Bananenscheiben toppen."
+      ],
+      "meal_style": "egg_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Haferflocken",
+        "Haferdrink",
+        "Skyr"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f10",
+      "name": "Tofu-Rührei mit Vollkornbrot",
+      "meal": "breakfast",
+      "diet": "vegan",
+      "time": 15,
+      "calories": 400,
+      "protein": 28,
+      "carbs": 25,
+      "fat": 20,
+      "fiber": 6,
+      "iron": 4.0,
+      "vitc": 15,
+      "calcium": 150,
+      "price": 1.8,
+      "allergens": [
+        "soja",
+        "gluten"
+      ],
+      "tags": [
+        "herzhaft",
+        "high-protein",
+        "warm"
+      ],
+      "emoji": "🍳",
+      "ingredients": [
+        {
+          "name": "Tofu",
+          "amount": 200,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 400,
+          "step": 25,
+          "kcal_per_unit": 1.45,
+          "protein_per_unit": 0.15,
+          "food_id": "tofu"
+        },
+        {
+          "name": "Kurkuma",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "kurkuma"
+        },
+        {
+          "name": "Sojasauce",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "sojasauce"
+        },
+        {
+          "name": "Paprika",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Vollkornbrot",
+          "amount": 2,
+          "unit": "Scheiben",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 95,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "vollkornbrot"
+        }
+      ],
+      "steps": [
+        "Tofu mit einer Gabel zerbröseln.",
+        "Mit Kurkuma und Sojasauce in der Pfanne anbraten, Paprika zugeben.",
+        "Mit Vollkornbrot servieren."
+      ],
+      "meal_style": "sandwich",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Tofu",
+        "Kurkuma",
+        "Sojasauce"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f11",
+      "name": "Brot mit Hüttenkäse & Banane",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 5,
+      "calories": 400,
+      "protein": 28,
+      "carbs": 45,
+      "fat": 10,
+      "fiber": 7,
+      "iron": 2.5,
+      "vitc": 10,
+      "calcium": 250,
+      "price": 1.3,
+      "allergens": [
+        "gluten",
+        "milch"
+      ],
+      "tags": [
+        "schnell",
+        "suess",
+        "high-protein",
+        "budget"
+      ],
+      "emoji": "🍞",
+      "ingredients": [
+        {
+          "name": "Vollkornbrot",
+          "amount": 3,
+          "unit": "Scheiben",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 2,
+          "max_amount": 6,
+          "step": 1,
+          "kcal_per_unit": 95,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "vollkornbrot"
+        },
+        {
+          "name": "Hüttenkäse",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 75,
+          "max_amount": 300,
+          "step": 25,
+          "kcal_per_unit": 0.98,
+          "protein_per_unit": 0.12,
+          "food_id": "hüttenkäse"
+        },
+        {
+          "name": "Banane",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "banane"
+        }
+      ],
+      "steps": [
+        "Brot mit Hüttenkäse bestreichen.",
+        "Banane in Scheiben darauflegen."
+      ],
+      "meal_style": "sandwich",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Vollkornbrot",
+        "Hüttenkäse",
+        "Banane"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f12",
+      "name": "Haferflocken-Pancakes",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 15,
+      "calories": 480,
+      "protein": 22,
+      "carbs": 60,
+      "fat": 16,
+      "fiber": 7,
+      "iron": 3.0,
+      "vitc": 8,
+      "calcium": 200,
+      "price": 1.1,
+      "allergens": [
+        "gluten",
+        "ei",
+        "milch"
+      ],
+      "tags": [
+        "suess",
+        "warm"
+      ],
+      "emoji": "🥞",
+      "ingredients": [
+        {
+          "name": "Haferflocken",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 40,
+          "max_amount": 160,
+          "step": 10,
+          "kcal_per_unit": 3.7,
+          "protein_per_unit": 0.13,
+          "food_id": "haferflocken"
+        },
+        {
+          "name": "Eier",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Milch",
+          "amount": 150,
+          "unit": "ml",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "milch"
+        },
+        {
+          "name": "Banane",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "banane"
+        }
+      ],
+      "steps": [
+        "Alles zu einem Teig pürieren.",
+        "In einer Pfanne kleine Pancakes von beiden Seiten goldbraun backen."
+      ],
+      "meal_style": "patty",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Haferflocken",
+        "Eier",
+        "Milch"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f13",
+      "name": "Griechischer Joghurt mit Honig & Walnüssen",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 5,
+      "calories": 400,
+      "protein": 22,
+      "carbs": 35,
+      "fat": 20,
+      "fiber": 5,
+      "iron": 2.0,
+      "vitc": 5,
+      "calcium": 250,
+      "price": 1.2,
+      "allergens": [
+        "milch",
+        "nuesse"
+      ],
+      "tags": [
+        "schnell",
+        "suess",
+        "high-protein"
+      ],
+      "emoji": "🥛",
+      "ingredients": [
+        {
+          "name": "Naturjoghurt",
+          "amount": 250,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 150,
+          "max_amount": 500,
+          "step": 25,
+          "kcal_per_unit": 0.62,
+          "protein_per_unit": 0.036,
+          "food_id": "naturjoghurt"
+        },
+        {
+          "name": "Walnüsse",
+          "amount": 25,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_fat",
+          "min_amount": 15,
+          "max_amount": 40,
+          "step": 5,
+          "kcal_per_unit": 6.54,
+          "protein_per_unit": 0.15,
+          "food_id": "walnüsse"
+        },
+        {
+          "name": "Honig",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "honig"
+        }
+      ],
+      "steps": [
+        "Joghurt in eine Schüssel geben.",
+        "Mit Walnüssen und Honig toppen."
+      ],
+      "meal_style": "breakfast_bowl",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Naturjoghurt",
+        "Walnüsse",
+        "Honig"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f14",
+      "name": "Avocado-Ei-Toast",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 10,
+      "calories": 430,
+      "protein": 20,
+      "carbs": 32,
+      "fat": 24,
+      "fiber": 8,
+      "iron": 3.0,
+      "vitc": 12,
+      "calcium": 120,
+      "price": 1.7,
+      "allergens": [
+        "gluten",
+        "ei"
+      ],
+      "tags": [
+        "herzhaft",
+        "schnell",
+        "high-protein"
+      ],
+      "emoji": "🥑",
+      "ingredients": [
+        {
+          "name": "Vollkornbrot",
+          "amount": 2,
+          "unit": "Scheiben",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 95,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "vollkornbrot"
+        },
+        {
+          "name": "Avocado",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "avocado"
+        },
+        {
+          "name": "Eier",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Zitrone",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 90,
+          "food_id": "zitrone"
+        }
+      ],
+      "steps": [
+        "Eier 7 Minuten kochen, pellen, halbieren.",
+        "Brot toasten, Avocado zerdrücken und würzen, Eier darauflegen."
+      ],
+      "meal_style": "sandwich",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Vollkornbrot",
+        "Avocado",
+        "Eier"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "f15",
+      "name": "Bananen-Haferflocken-Cookies",
+      "meal": "breakfast",
+      "diet": "vegan",
+      "time": 20,
+      "calories": 350,
+      "protein": 8,
+      "carbs": 60,
+      "fat": 10,
+      "fiber": 7,
+      "iron": 2.5,
+      "vitc": 8,
+      "calcium": 60,
+      "price": 0.6,
+      "allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "suess",
+        "meal-prep",
+        "budget"
+      ],
+      "emoji": "🍪",
+      "ingredients": [
+        {
+          "name": "Banane",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "banane"
+        },
+        {
+          "name": "Haferflocken",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.7,
+          "protein_per_unit": 0.13,
+          "food_id": "haferflocken"
+        },
+        {
+          "name": "Rosinen",
+          "amount": 30,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_fruit",
+          "food_id": "rosinen"
+        },
+        {
+          "name": "Ahornsirup",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "ahornsirup"
+        }
+      ],
+      "steps": [
+        "Banane zerdrücken, mit Haferflocken, Rosinen und Ahornsirup mischen.",
+        "Häufchen auf ein Blech setzen, bei 180 °C ca. 15 Minuten backen."
+      ],
+      "meal_style": "breakfast_bowl",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Banane",
+        "Haferflocken",
+        "Rosinen"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "f16",
+      "name": "Chia-Pudding mit Beeren",
+      "meal": "breakfast",
+      "diet": "vegan",
+      "time": 10,
+      "calories": 380,
+      "protein": 12,
+      "carbs": 40,
+      "fat": 18,
+      "fiber": 12,
+      "iron": 3.5,
+      "vitc": 10,
+      "calcium": 250,
+      "price": 1.4,
+      "allergens": [],
+      "tags": [
+        "suess",
+        "meal-prep",
+        "high-fiber"
+      ],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Chiasamen",
+          "amount": 30,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "chiasamen"
+        },
+        {
+          "name": "Haferdrink",
+          "amount": 250,
+          "unit": "ml",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "haferdrink"
+        },
+        {
+          "name": "TK-Beeren",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Gefrierschrank",
+          "role": "fixed_fruit",
+          "food_id": "tk-beeren"
+        },
+        {
+          "name": "Ahornsirup",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "ahornsirup"
+        }
+      ],
+      "steps": [
+        "Chiasamen mit Haferdrink verrühren und über Nacht quellen lassen.",
+        "Mit Beeren und Ahornsirup toppen."
+      ],
+      "meal_style": "breakfast_bowl",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Chiasamen",
+        "Haferdrink",
+        "TK-Beeren"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "m1",
+      "name": "Kichererbsen-Curry mit Reis",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 620,
+      "protein": 22,
+      "carbs": 85,
+      "fat": 18,
+      "fiber": 16,
+      "iron": 5.5,
+      "vitc": 25,
+      "calcium": 120,
+      "price": 1.8,
+      "allergens": [],
+      "tags": [
+        "warm",
+        "meal-prep",
+        "high-fiber",
+        "high-protein"
+      ],
+      "emoji": "🍛",
+      "ingredients": [
+        {
+          "name": "Kichererbsen (Dose)",
+          "amount": 240,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 120.0,
+          "max_amount": 480.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.2083333333333333,
+          "protein_per_unit": 0.06666666666666667,
+          "food_id": "kichererbsen (dose)"
+        },
+        {
+          "name": "Kokosmilch",
+          "amount": 200,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_flavor",
+          "food_id": "kokosmilch"
+        },
+        {
+          "name": "Reis",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 200,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Currypaste",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "currypaste"
+        }
+      ],
+      "steps": [
+        "Zwiebel anschwitzen, Currypaste kurz mitrösten.",
+        "Tomaten, Kokosmilch und Kichererbsen zugeben, 15 Minuten köcheln.",
+        "Mit Reis servieren."
+      ],
+      "meal_style": "curry",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Kichererbsen (Dose)",
+        "Kokosmilch",
+        "Reis"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "m2",
+      "name": "Pasta mit Tomatensoße",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 15,
+      "calories": 650,
+      "protein": 20,
+      "carbs": 110,
+      "fat": 12,
+      "fiber": 9,
+      "iron": 3.5,
+      "vitc": 20,
+      "calcium": 80,
+      "price": 1.2,
+      "allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "warm",
+        "schnell",
+        "budget"
+      ],
+      "emoji": "🍝",
+      "ingredients": [
+        {
+          "name": "Nudeln",
+          "amount": 120,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 70,
+          "max_amount": 240,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "nudeln"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 250,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Knoblauch",
+          "amount": 1,
+          "unit": "Zehe",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "knoblauch"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Nudeln kochen.",
+        "Knoblauch in Öl anbraten, Tomaten zugeben, würzen, 5 Minuten köcheln.",
+        "Alles vermengen."
+      ],
+      "meal_style": "pasta",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Nudeln",
+        "Passierte Tomaten",
+        "Knoblauch"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "m3",
+      "name": "Linsensalat mit Feta",
+      "meal": "lunch",
+      "diet": "vegetarisch",
+      "time": 20,
+      "calories": 520,
+      "protein": 25,
+      "carbs": 50,
+      "fat": 20,
+      "fiber": 14,
+      "iron": 6.0,
+      "vitc": 20,
+      "calcium": 180,
+      "price": 1.9,
+      "allergens": [
+        "milch"
+      ],
+      "tags": [
+        "kalt",
+        "meal-prep",
+        "high-protein",
+        "high-fiber"
+      ],
+      "emoji": "🥗",
+      "ingredients": [
+        {
+          "name": "Berglinsen",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_protein",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.25,
+          "food_id": "berglinsen"
+        },
+        {
+          "name": "Feta",
+          "amount": 50,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "feta"
+        },
+        {
+          "name": "Gurke",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 350,
+          "food_id": "gurke"
+        },
+        {
+          "name": "Tomate",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "tomate"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 2,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 1.0,
+          "max_amount": 3.0,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Linsen kochen und abkühlen lassen.",
+        "Gemüse würfeln, alles mit Öl und Essig vermengen, Feta darüber bröseln."
+      ],
+      "meal_style": "salad",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Berglinsen",
+        "Feta",
+        "Gurke"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "m4",
+      "name": "Kartoffelsuppe",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 30,
+      "calories": 450,
+      "protein": 12,
+      "carbs": 70,
+      "fat": 12,
+      "fiber": 10,
+      "iron": 2.5,
+      "vitc": 30,
+      "calcium": 90,
+      "price": 1.1,
+      "allergens": [],
+      "tags": [
+        "warm",
+        "budget",
+        "meal-prep"
+      ],
+      "emoji": "🥔",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 400,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 225,
+          "max_amount": 800,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Karotte",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 80,
+          "food_id": "karotte"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Gemüsebrühe",
+          "amount": 750,
+          "unit": "ml",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "gemüsebrühe"
+        }
+      ],
+      "steps": [
+        "Gemüse würfeln und in Brühe weich kochen.",
+        "Teilweise pürieren, würzen, servieren."
+      ],
+      "meal_style": "soup",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Karotte",
+        "Zwiebel"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "m5",
+      "name": "Thunfisch-Sandwich",
+      "meal": "lunch",
+      "diet": "pescetarisch",
+      "time": 10,
+      "calories": 480,
+      "protein": 30,
+      "carbs": 45,
+      "fat": 16,
+      "fiber": 5,
+      "iron": 3.0,
+      "vitc": 8,
+      "calcium": 100,
+      "price": 1.7,
+      "allergens": [
+        "gluten",
+        "fisch"
+      ],
+      "tags": [
+        "schnell",
+        "kalt",
+        "high-protein"
+      ],
+      "emoji": "🥪",
+      "ingredients": [
+        {
+          "name": "Vollkornbrot",
+          "amount": 3,
+          "unit": "Scheiben",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 2,
+          "max_amount": 6,
+          "step": 1,
+          "kcal_per_unit": 95,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "vollkornbrot"
+        },
+        {
+          "name": "Thunfisch (Dose)",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 150,
+          "max_amount": 300,
+          "step": 150,
+          "kcal_per_unit": 0.8666666666666667,
+          "protein_per_unit": 0.19333333333333333,
+          "food_id": "thunfisch (dose)"
+        },
+        {
+          "name": "Mais (Dose)",
+          "amount": 50,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "mais (dose)"
+        },
+        {
+          "name": "Gurke",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 350,
+          "food_id": "gurke"
+        }
+      ],
+      "steps": [
+        "Thunfisch mit Mais mischen.",
+        "Auf Brot verteilen, mit Gurkenscheiben belegen."
+      ],
+      "meal_style": "sandwich",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Vollkornbrot",
+        "Thunfisch (Dose)",
+        "Mais (Dose)"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "m6",
+      "name": "Gemüse-Bowl mit Tofu",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 580,
+      "protein": 28,
+      "carbs": 65,
+      "fat": 20,
+      "fiber": 12,
+      "iron": 4.5,
+      "vitc": 35,
+      "calcium": 150,
+      "price": 2.2,
+      "allergens": [
+        "soja",
+        "gluten"
+      ],
+      "tags": [
+        "bowl",
+        "meal-prep",
+        "high-protein"
+      ],
+      "emoji": "🥡",
+      "ingredients": [
+        {
+          "name": "Tofu",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 75,
+          "max_amount": 300,
+          "step": 25,
+          "kcal_per_unit": 1.45,
+          "protein_per_unit": 0.15,
+          "food_id": "tofu"
+        },
+        {
+          "name": "Reis",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 40,
+          "max_amount": 160,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Brokkoli",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "brokkoli"
+        },
+        {
+          "name": "Karotte",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 80,
+          "food_id": "karotte"
+        },
+        {
+          "name": "Sojasauce",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "sojasauce"
+        }
+      ],
+      "steps": [
+        "Reis kochen, Gemüse dämpfen.",
+        "Tofu würfeln und in Sojasauce braten.",
+        "Alles in einer Bowl anrichten."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Tofu",
+        "Reis",
+        "Brokkoli"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "m7",
+      "name": "Nudelsalat mit Mozzarella",
+      "meal": "lunch",
+      "diet": "vegetarisch",
+      "time": 20,
+      "calories": 600,
+      "protein": 22,
+      "carbs": 75,
+      "fat": 22,
+      "fiber": 7,
+      "iron": 2.5,
+      "vitc": 25,
+      "calcium": 220,
+      "price": 1.8,
+      "allergens": [
+        "gluten",
+        "milch"
+      ],
+      "tags": [
+        "kalt",
+        "meal-prep"
+      ],
+      "emoji": "🧀",
+      "ingredients": [
+        {
+          "name": "Nudeln",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "nudeln"
+        },
+        {
+          "name": "Mozzarella",
+          "amount": 50,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "mozzarella"
+        },
+        {
+          "name": "Tomate",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "tomate"
+        },
+        {
+          "name": "Basilikum",
+          "amount": 1,
+          "unit": "Bund",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "basilikum"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 2,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 1.0,
+          "max_amount": 3.0,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Nudeln kochen und abkühlen lassen.",
+        "Tomaten und Mozzarella würfeln, alles mit Öl vermengen."
+      ],
+      "meal_style": "pasta",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Nudeln",
+        "Mozzarella",
+        "Tomate"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "m8",
+      "name": "Reis mit Spiegelei & Gemüse",
+      "meal": "lunch",
+      "diet": "vegetarisch",
+      "time": 20,
+      "calories": 600,
+      "protein": 24,
+      "carbs": 80,
+      "fat": 20,
+      "fiber": 7,
+      "iron": 3.5,
+      "vitc": 30,
+      "calcium": 80,
+      "price": 1.5,
+      "allergens": [
+        "ei"
+      ],
+      "tags": [
+        "warm",
+        "schnell",
+        "high-protein"
+      ],
+      "emoji": "🍚",
+      "ingredients": [
+        {
+          "name": "Reis",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Eier",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "TK-Gemüse",
+          "amount": 200,
+          "unit": "g",
+          "storage_category": "Gefrierschrank",
+          "role": "fixed_vegetable",
+          "food_id": "tk-gemüse"
+        },
+        {
+          "name": "Sojasauce",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "sojasauce"
+        }
+      ],
+      "steps": [
+        "Reis kochen.",
+        "Gemüse in der Pfanne anbraten, Spiegeeleier daneben braten.",
+        "Alles auf dem Reis anrichten."
+      ],
+      "meal_style": "egg_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Reis",
+        "Eier",
+        "TK-Gemüse"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "m9",
+      "name": "Bohnen-Burrito-Bowl",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 20,
+      "calories": 650,
+      "protein": 26,
+      "carbs": 90,
+      "fat": 16,
+      "fiber": 18,
+      "iron": 6.0,
+      "vitc": 20,
+      "calcium": 100,
+      "price": 1.9,
+      "allergens": [],
+      "tags": [
+        "bowl",
+        "meal-prep",
+        "high-protein",
+        "high-fiber"
+      ],
+      "emoji": "🌯",
+      "ingredients": [
+        {
+          "name": "Kidneybohnen (Dose)",
+          "amount": 240,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 120.0,
+          "max_amount": 480.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.0833333333333333,
+          "protein_per_unit": 0.07083333333333333,
+          "food_id": "kidneybohnen (dose)"
+        },
+        {
+          "name": "Mais (Dose)",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "mais (dose)"
+        },
+        {
+          "name": "Reis",
+          "amount": 90,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 50,
+          "max_amount": 180,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Salat",
+          "amount": 50,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "salat"
+        },
+        {
+          "name": "Avocado",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "avocado"
+        }
+      ],
+      "steps": [
+        "Reis kochen.",
+        "Bohnen und Mais erwärmen, mit Reis, Salat und Avocado in einer Bowl schichten."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Kidneybohnen (Dose)",
+        "Mais (Dose)",
+        "Reis"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "m10",
+      "name": "Linsen-Bolognese mit Nudeln",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 640,
+      "protein": 28,
+      "carbs": 85,
+      "fat": 12,
+      "fiber": 14,
+      "iron": 6.5,
+      "vitc": 20,
+      "calcium": 70,
+      "price": 1.4,
+      "allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "warm",
+        "high-protein",
+        "high-fiber",
+        "budget"
+      ],
+      "emoji": "🍝",
+      "ingredients": [
+        {
+          "name": "Rote Linsen",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_protein",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.25,
+          "food_id": "rote linsen"
+        },
+        {
+          "name": "Nudeln",
+          "amount": 110,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 220,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "nudeln"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 250,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Knoblauch",
+          "amount": 1,
+          "unit": "Zehe",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "knoblauch"
+        }
+      ],
+      "steps": [
+        "Zwiebel und Knoblauch anbraten, Linsen und Tomaten zugeben, 15 Minuten köcheln.",
+        "Nudeln kochen und mit der Soße vermengen."
+      ],
+      "meal_style": "pasta",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Rote Linsen",
+        "Nudeln",
+        "Passierte Tomaten"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "m11",
+      "name": "Kartoffel-Rösti mit Kräuterquark",
+      "meal": "lunch",
+      "diet": "vegetarisch",
+      "time": 30,
+      "calories": 550,
+      "protein": 22,
+      "carbs": 60,
+      "fat": 22,
+      "fiber": 7,
+      "iron": 2.5,
+      "vitc": 25,
+      "calcium": 180,
+      "price": 1.4,
+      "allergens": [
+        "milch",
+        "ei"
+      ],
+      "tags": [
+        "warm",
+        "budget"
+      ],
+      "emoji": "🥔",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 350,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 200,
+          "max_amount": 700,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Quark",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 50,
+          "max_amount": 200,
+          "step": 25,
+          "kcal_per_unit": 0.67,
+          "protein_per_unit": 0.12,
+          "food_id": "quark"
+        },
+        {
+          "name": "Eier",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 1,
+          "max_amount": 2,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Mehl",
+          "amount": 20,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 10,
+          "max_amount": 40,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.1,
+          "food_id": "mehl"
+        },
+        {
+          "name": "Schnittlauch",
+          "amount": 1,
+          "unit": "Bund",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "schnittlauch"
+        }
+      ],
+      "steps": [
+        "Kartoffeln reiben, mit Ei und Mehl mischen, Rösti goldbraun braten.",
+        "Quark mit Schnittlauch verrühren und dazu servieren."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Quark",
+        "Eier"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "m12",
+      "name": "Couscous-Salat mit Kichererbsen",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 15,
+      "calories": 580,
+      "protein": 20,
+      "carbs": 90,
+      "fat": 12,
+      "fiber": 12,
+      "iron": 4.0,
+      "vitc": 30,
+      "calcium": 80,
+      "price": 1.6,
+      "allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "kalt",
+        "schnell",
+        "meal-prep"
+      ],
+      "emoji": "🥗",
+      "ingredients": [
+        {
+          "name": "Couscous",
+          "amount": 90,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 50,
+          "max_amount": 180,
+          "step": 10,
+          "kcal_per_unit": 3.65,
+          "protein_per_unit": 0.12,
+          "food_id": "couscous"
+        },
+        {
+          "name": "Kichererbsen (Dose)",
+          "amount": 120.0,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 60.0,
+          "max_amount": 240.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.2083333333333333,
+          "protein_per_unit": 0.06666666666666667,
+          "food_id": "kichererbsen (dose)"
+        },
+        {
+          "name": "Tomate",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "tomate"
+        },
+        {
+          "name": "Gurke",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 350,
+          "food_id": "gurke"
+        },
+        {
+          "name": "Zitrone",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 90,
+          "food_id": "zitrone"
+        }
+      ],
+      "steps": [
+        "Couscous mit kochendem Wasser quellen lassen.",
+        "Gemüse würfeln, Kichererbsen zugeben, mit Zitronensaft und Öl marinieren."
+      ],
+      "meal_style": "salad",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Couscous",
+        "Kichererbsen (Dose)",
+        "Tomate"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "m13",
+      "name": "Hüttenkäse-Kartoffeln",
+      "meal": "lunch",
+      "diet": "vegetarisch",
+      "time": 25,
+      "calories": 520,
+      "protein": 30,
+      "carbs": 55,
+      "fat": 15,
+      "fiber": 8,
+      "iron": 2.5,
+      "vitc": 25,
+      "calcium": 280,
+      "price": 1.7,
+      "allergens": [
+        "milch"
+      ],
+      "tags": [
+        "warm",
+        "high-protein"
+      ],
+      "emoji": "🥔",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 350,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 200,
+          "max_amount": 700,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Hüttenkäse",
+          "amount": 200,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 400,
+          "step": 25,
+          "kcal_per_unit": 0.98,
+          "protein_per_unit": 0.12,
+          "food_id": "hüttenkäse"
+        },
+        {
+          "name": "TK-Gemüse",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Gefrierschrank",
+          "role": "fixed_vegetable",
+          "food_id": "tk-gemüse"
+        },
+        {
+          "name": "Schnittlauch",
+          "amount": 1,
+          "unit": "Bund",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "schnittlauch"
+        }
+      ],
+      "steps": [
+        "Kartoffeln kochen.",
+        "Gemüse erwärmen, mit Kartoffeln und Hüttenkäse servieren."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Hüttenkäse",
+        "TK-Gemüse"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "m14",
+      "name": "Thunfisch-Nudelsalat",
+      "meal": "lunch",
+      "diet": "pescetarisch",
+      "time": 20,
+      "calories": 620,
+      "protein": 35,
+      "carbs": 70,
+      "fat": 18,
+      "fiber": 7,
+      "iron": 3.5,
+      "vitc": 15,
+      "calcium": 120,
+      "price": 1.9,
+      "allergens": [
+        "gluten",
+        "fisch"
+      ],
+      "tags": [
+        "kalt",
+        "meal-prep",
+        "high-protein"
+      ],
+      "emoji": "🍝",
+      "ingredients": [
+        {
+          "name": "Nudeln",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "nudeln"
+        },
+        {
+          "name": "Thunfisch (Dose)",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 150,
+          "max_amount": 300,
+          "step": 150,
+          "kcal_per_unit": 0.8666666666666667,
+          "protein_per_unit": 0.19333333333333333,
+          "food_id": "thunfisch (dose)"
+        },
+        {
+          "name": "Mais (Dose)",
+          "amount": 50,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "mais (dose)"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Naturjoghurt",
+          "amount": 50,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 25,
+          "max_amount": 100,
+          "step": 25,
+          "kcal_per_unit": 0.62,
+          "protein_per_unit": 0.036,
+          "food_id": "naturjoghurt"
+        }
+      ],
+      "steps": [
+        "Nudeln kochen und abkühlen lassen.",
+        "Thunfisch, Mais und Paprika untermischen, mit Joghurt binden."
+      ],
+      "meal_style": "pasta",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Nudeln",
+        "Thunfisch (Dose)",
+        "Mais (Dose)"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "m15",
+      "name": "Gemüse-Reispfanne mit Ei",
+      "meal": "lunch",
+      "diet": "vegetarisch",
+      "time": 20,
+      "calories": 580,
+      "protein": 20,
+      "carbs": 78,
+      "fat": 18,
+      "fiber": 8,
+      "iron": 3.0,
+      "vitc": 35,
+      "calcium": 70,
+      "price": 1.5,
+      "allergens": [
+        "ei"
+      ],
+      "tags": [
+        "warm",
+        "schnell",
+        "budget"
+      ],
+      "emoji": "🍚",
+      "ingredients": [
+        {
+          "name": "Reis",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Eier",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "TK-Gemüse",
+          "amount": 250,
+          "unit": "g",
+          "storage_category": "Gefrierschrank",
+          "role": "fixed_vegetable",
+          "food_id": "tk-gemüse"
+        },
+        {
+          "name": "Sojasauce",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "sojasauce"
+        }
+      ],
+      "steps": [
+        "Reis kochen.",
+        "Gemüse anbraten, Reis und verquirlte Eier zugeben, durchbraten, mit Sojasauce würzen."
+      ],
+      "meal_style": "egg_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Reis",
+        "Eier",
+        "TK-Gemüse"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "m16",
+      "name": "Kichererbsen-Wraps",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 15,
+      "calories": 560,
+      "protein": 20,
+      "carbs": 75,
+      "fat": 18,
+      "fiber": 13,
+      "iron": 4.5,
+      "vitc": 20,
+      "calcium": 90,
+      "price": 1.6,
+      "allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "schnell",
+        "meal-prep",
+        "high-fiber"
+      ],
+      "emoji": "🌯",
+      "ingredients": [
+        {
+          "name": "Wraps",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 160,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "wraps"
+        },
+        {
+          "name": "Kichererbsen (Dose)",
+          "amount": 120.0,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 60.0,
+          "max_amount": 240.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.2083333333333333,
+          "protein_per_unit": 0.06666666666666667,
+          "food_id": "kichererbsen (dose)"
+        },
+        {
+          "name": "Salat",
+          "amount": 50,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "salat"
+        },
+        {
+          "name": "Tomate",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "tomate"
+        },
+        {
+          "name": "Hummus",
+          "amount": 2,
+          "unit": "EL",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "hummus"
+        }
+      ],
+      "steps": [
+        "Kichererbsen leicht zerdrücken und würzen.",
+        "Wraps mit Hummus bestreichen, mit Kichererbsen, Salat und Tomate füllen."
+      ],
+      "meal_style": "wrap",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Wraps",
+        "Kichererbsen (Dose)",
+        "Salat"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "m17",
+      "name": "Ofenkartoffeln mit Joghurt-Dip",
+      "meal": "lunch",
+      "diet": "vegetarisch",
+      "time": 40,
+      "calories": 520,
+      "protein": 18,
+      "carbs": 70,
+      "fat": 20,
+      "fiber": 9,
+      "iron": 3.0,
+      "vitc": 30,
+      "calcium": 220,
+      "price": 1.3,
+      "allergens": [
+        "milch"
+      ],
+      "tags": [
+        "warm",
+        "budget"
+      ],
+      "emoji": "🥔",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 400,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 225,
+          "max_amount": 800,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Naturjoghurt",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 75,
+          "max_amount": 300,
+          "step": 25,
+          "kcal_per_unit": 0.62,
+          "protein_per_unit": 0.036,
+          "food_id": "naturjoghurt"
+        },
+        {
+          "name": "Knoblauch",
+          "amount": 1,
+          "unit": "Zehe",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "knoblauch"
+        },
+        {
+          "name": "Paprikapulver",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "paprikapulver"
+        }
+      ],
+      "steps": [
+        "Kartoffeln spalten, mit Öl und Gewürzen mischen, bei 200 °C 30 Minuten backen.",
+        "Joghurt mit Knoblauch verrühren, dazu servieren."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Naturjoghurt",
+        "Knoblauch"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "m18",
+      "name": "Tomaten-Linsen-Suppe",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 480,
+      "protein": 22,
+      "carbs": 65,
+      "fat": 10,
+      "fiber": 12,
+      "iron": 5.5,
+      "vitc": 25,
+      "calcium": 70,
+      "price": 1.2,
+      "allergens": [],
+      "tags": [
+        "warm",
+        "budget",
+        "high-fiber",
+        "meal-prep"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Rote Linsen",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_protein",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.25,
+          "food_id": "rote linsen"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 400,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Karotte",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 80,
+          "food_id": "karotte"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Gemüsebrühe",
+          "amount": 750,
+          "unit": "ml",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "gemüsebrühe"
+        }
+      ],
+      "steps": [
+        "Zwiebel und Karotte anschwitzen.",
+        "Linsen, Tomaten und Brühe zugeben, 15 Minuten köcheln, pürieren."
+      ],
+      "meal_style": "soup",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Rote Linsen",
+        "Passierte Tomaten",
+        "Karotte"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "a1",
+      "name": "Chili sin Carne",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 30,
+      "calories": 550,
+      "protein": 24,
+      "carbs": 70,
+      "fat": 14,
+      "fiber": 18,
+      "iron": 6.5,
+      "vitc": 25,
+      "calcium": 100,
+      "price": 1.6,
+      "allergens": [],
+      "tags": [
+        "warm",
+        "meal-prep",
+        "high-fiber",
+        "high-protein",
+        "budget"
+      ],
+      "emoji": "🌶️",
+      "ingredients": [
+        {
+          "name": "Kidneybohnen (Dose)",
+          "amount": 240,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 120.0,
+          "max_amount": 480.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.0833333333333333,
+          "protein_per_unit": 0.07083333333333333,
+          "food_id": "kidneybohnen (dose)"
+        },
+        {
+          "name": "Mais (Dose)",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "mais (dose)"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 400,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Reis",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 40,
+          "max_amount": 160,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        }
+      ],
+      "steps": [
+        "Zwiebel und Paprika anbraten.",
+        "Tomaten, Bohnen und Mais zugeben, 20 Minuten köcheln.",
+        "Mit Reis servieren."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Kidneybohnen (Dose)",
+        "Mais (Dose)",
+        "Passierte Tomaten"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "a2",
+      "name": "Ofenlachs mit Kartoffeln & Brokkoli",
+      "meal": "dinner",
+      "diet": "pescetarisch",
+      "time": 35,
+      "calories": 620,
+      "protein": 38,
+      "carbs": 45,
+      "fat": 28,
+      "fiber": 8,
+      "iron": 3.0,
+      "vitc": 90,
+      "calcium": 150,
+      "price": 3.8,
+      "allergens": [
+        "fisch"
+      ],
+      "tags": [
+        "warm",
+        "high-protein"
+      ],
+      "emoji": "🐟",
+      "ingredients": [
+        {
+          "name": "Lachsfilet",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 75,
+          "max_amount": 300,
+          "step": 25,
+          "kcal_per_unit": 2.08,
+          "protein_per_unit": 0.2,
+          "food_id": "lachsfilet"
+        },
+        {
+          "name": "Kartoffeln",
+          "amount": 250,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 150,
+          "max_amount": 500,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Brokkoli",
+          "amount": 200,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "brokkoli"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Kartoffeln 20 Minuten im Ofen garen.",
+        "Lachs und Brokkoli zugeben, weitere 12 Minuten garen."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Lachsfilet",
+        "Kartoffeln",
+        "Brokkoli"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a3",
+      "name": "Gemüsepfanne mit Tofu & Reis",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 20,
+      "calories": 560,
+      "protein": 26,
+      "carbs": 68,
+      "fat": 16,
+      "fiber": 11,
+      "iron": 4.0,
+      "vitc": 40,
+      "calcium": 130,
+      "price": 2.0,
+      "allergens": [
+        "soja"
+      ],
+      "tags": [
+        "warm",
+        "schnell",
+        "high-protein"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Tofu",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 75,
+          "max_amount": 300,
+          "step": 25,
+          "kcal_per_unit": 1.45,
+          "protein_per_unit": 0.15,
+          "food_id": "tofu"
+        },
+        {
+          "name": "Reis",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 40,
+          "max_amount": 160,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Zucchini",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 200,
+          "food_id": "zucchini"
+        },
+        {
+          "name": "Sojasauce",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "sojasauce"
+        }
+      ],
+      "steps": [
+        "Reis kochen.",
+        "Tofu und Gemüse in der Pfanne braten, mit Sojasauce abschmecken."
+      ],
+      "meal_style": "grain_bowl",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Tofu",
+        "Reis",
+        "Paprika"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a4",
+      "name": "Shakshuka",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 25,
+      "calories": 480,
+      "protein": 22,
+      "carbs": 30,
+      "fat": 28,
+      "fiber": 8,
+      "iron": 4.0,
+      "vitc": 50,
+      "calcium": 200,
+      "price": 1.9,
+      "allergens": [
+        "ei"
+      ],
+      "tags": [
+        "warm",
+        "herzhaft",
+        "low-carb"
+      ],
+      "emoji": "🍳",
+      "ingredients": [
+        {
+          "name": "Eier",
+          "amount": 3,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 2,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 400,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Kreuzkümmel",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "kreuzkümmel"
+        }
+      ],
+      "steps": [
+        "Zwiebel und Paprika in Tomatensoße köcheln.",
+        "Mulden formen, Eier hineinschlagen, zugedeckt stocken lassen."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Eier",
+        "Passierte Tomaten",
+        "Paprika"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a5",
+      "name": "Vollkornbrot mit Hüttenkäse & Gurke",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 5,
+      "calories": 380,
+      "protein": 28,
+      "carbs": 40,
+      "fat": 10,
+      "fiber": 8,
+      "iron": 3.0,
+      "vitc": 8,
+      "calcium": 250,
+      "price": 1.4,
+      "allergens": [
+        "gluten",
+        "milch"
+      ],
+      "tags": [
+        "schnell",
+        "kalt",
+        "high-protein",
+        "budget"
+      ],
+      "emoji": "🍞",
+      "ingredients": [
+        {
+          "name": "Vollkornbrot",
+          "amount": 3,
+          "unit": "Scheiben",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 2,
+          "max_amount": 6,
+          "step": 1,
+          "kcal_per_unit": 95,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "vollkornbrot"
+        },
+        {
+          "name": "Hüttenkäse",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 75,
+          "max_amount": 300,
+          "step": 25,
+          "kcal_per_unit": 0.98,
+          "protein_per_unit": 0.12,
+          "food_id": "hüttenkäse"
+        },
+        {
+          "name": "Gurke",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 350,
+          "food_id": "gurke"
+        }
+      ],
+      "steps": [
+        "Brot mit Hüttenkäse bestreichen.",
+        "Gurkenscheiben auflegen, pfeffern."
+      ],
+      "meal_style": "sandwich",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Vollkornbrot",
+        "Hüttenkäse",
+        "Gurke"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a6",
+      "name": "Kartoffelpuffer mit Apfelmus",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 30,
+      "calories": 520,
+      "protein": 12,
+      "carbs": 75,
+      "fat": 18,
+      "fiber": 7,
+      "iron": 2.0,
+      "vitc": 30,
+      "calcium": 80,
+      "price": 1.2,
+      "allergens": [
+        "gluten",
+        "ei"
+      ],
+      "tags": [
+        "warm",
+        "budget"
+      ],
+      "emoji": "🥞",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 400,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 225,
+          "max_amount": 800,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Eier",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 1,
+          "max_amount": 2,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Mehl",
+          "amount": 30,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 20,
+          "max_amount": 60,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.1,
+          "food_id": "mehl"
+        },
+        {
+          "name": "Apfelmus",
+          "amount": 50,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "fixed_flavor",
+          "food_id": "apfelmus"
+        }
+      ],
+      "steps": [
+        "Kartoffeln reiben, mit Ei und Mehl mischen.",
+        "Puffer in Öl goldbraun braten, mit Apfelmus servieren."
+      ],
+      "meal_style": "patty",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Eier",
+        "Mehl"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a7",
+      "name": "Linsendahl mit Spinat",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 30,
+      "calories": 540,
+      "protein": 26,
+      "carbs": 70,
+      "fat": 14,
+      "fiber": 15,
+      "iron": 7.0,
+      "vitc": 20,
+      "calcium": 140,
+      "price": 1.5,
+      "allergens": [],
+      "tags": [
+        "warm",
+        "meal-prep",
+        "high-fiber",
+        "high-protein",
+        "budget"
+      ],
+      "emoji": "🍛",
+      "ingredients": [
+        {
+          "name": "Rote Linsen",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_protein",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.25,
+          "food_id": "rote linsen"
+        },
+        {
+          "name": "Kokosmilch",
+          "amount": 150,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_flavor",
+          "food_id": "kokosmilch"
+        },
+        {
+          "name": "Spinat",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "spinat"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Currypulver",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "currypulver"
+        }
+      ],
+      "steps": [
+        "Linsen mit Gewürzen und Wasser 15 Minuten köcheln.",
+        "Kokosmilch und Spinat zugeben, 5 Minuten ziehen lassen."
+      ],
+      "meal_style": "curry",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Rote Linsen",
+        "Kokosmilch",
+        "Spinat"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "a8",
+      "name": "Gemüse-Frittata",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 25,
+      "calories": 450,
+      "protein": 25,
+      "carbs": 20,
+      "fat": 28,
+      "fiber": 6,
+      "iron": 3.0,
+      "vitc": 45,
+      "calcium": 220,
+      "price": 1.7,
+      "allergens": [
+        "ei",
+        "milch"
+      ],
+      "tags": [
+        "warm",
+        "high-protein",
+        "low-carb"
+      ],
+      "emoji": "🥘",
+      "ingredients": [
+        {
+          "name": "Eier",
+          "amount": 3,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 2,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Zucchini",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 200,
+          "food_id": "zucchini"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Geriebener Käse",
+          "amount": 30,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "geriebener käse"
+        }
+      ],
+      "steps": [
+        "Gemüse in der Pfanne anbraten.",
+        "Verquirlte Eier darübergießen, Käse streuen, stocken lassen."
+      ],
+      "meal_style": "egg_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Eier",
+        "Zucchini",
+        "Paprika"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a9",
+      "name": "Thunfisch-Ofengemüse",
+      "meal": "dinner",
+      "diet": "pescetarisch",
+      "time": 35,
+      "calories": 520,
+      "protein": 35,
+      "carbs": 40,
+      "fat": 20,
+      "fiber": 9,
+      "iron": 3.5,
+      "vitc": 60,
+      "calcium": 120,
+      "price": 2.6,
+      "allergens": [
+        "fisch"
+      ],
+      "tags": [
+        "warm",
+        "high-protein"
+      ],
+      "emoji": "🐟",
+      "ingredients": [
+        {
+          "name": "Thunfisch (Dose)",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 150,
+          "max_amount": 300,
+          "step": 150,
+          "kcal_per_unit": 0.8666666666666667,
+          "protein_per_unit": 0.19333333333333333,
+          "food_id": "thunfisch (dose)"
+        },
+        {
+          "name": "Kartoffeln",
+          "amount": 250,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 150,
+          "max_amount": 500,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Zucchini",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 200,
+          "food_id": "zucchini"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Gemüse und Kartoffeln würfeln, mit Öl mischen, 25 Minuten bei 200 °C backen.",
+        "Thunfisch unterheben und 5 weitere Minuten garen."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Thunfisch (Dose)",
+        "Kartoffeln",
+        "Zucchini"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a10",
+      "name": "Tofu-Curry mit Reis",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 620,
+      "protein": 30,
+      "carbs": 75,
+      "fat": 18,
+      "fiber": 10,
+      "iron": 4.5,
+      "vitc": 30,
+      "calcium": 120,
+      "price": 2.1,
+      "allergens": [
+        "soja"
+      ],
+      "tags": [
+        "warm",
+        "high-protein",
+        "meal-prep"
+      ],
+      "emoji": "🍛",
+      "ingredients": [
+        {
+          "name": "Tofu",
+          "amount": 200,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 400,
+          "step": 25,
+          "kcal_per_unit": 1.45,
+          "protein_per_unit": 0.15,
+          "food_id": "tofu"
+        },
+        {
+          "name": "Reis",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 40,
+          "max_amount": 160,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Kokosmilch",
+          "amount": 200,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_flavor",
+          "food_id": "kokosmilch"
+        },
+        {
+          "name": "TK-Gemüse",
+          "amount": 200,
+          "unit": "g",
+          "storage_category": "Gefrierschrank",
+          "role": "fixed_vegetable",
+          "food_id": "tk-gemüse"
+        },
+        {
+          "name": "Currypaste",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "currypaste"
+        }
+      ],
+      "steps": [
+        "Reis kochen.",
+        "Tofu würfeln und anbraten, Currypaste, Gemüse und Kokosmilch zugeben, 10 Minuten köcheln."
+      ],
+      "meal_style": "curry",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Tofu",
+        "Reis",
+        "Kokosmilch"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "a11",
+      "name": "Kidneybohnen-Pfanne",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 20,
+      "calories": 540,
+      "protein": 27,
+      "carbs": 65,
+      "fat": 12,
+      "fiber": 17,
+      "iron": 6.5,
+      "vitc": 25,
+      "calcium": 90,
+      "price": 1.4,
+      "allergens": [],
+      "tags": [
+        "warm",
+        "schnell",
+        "high-protein",
+        "high-fiber",
+        "budget"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Kidneybohnen (Dose)",
+          "amount": 240,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 120.0,
+          "max_amount": 480.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.0833333333333333,
+          "protein_per_unit": 0.07083333333333333,
+          "food_id": "kidneybohnen (dose)"
+        },
+        {
+          "name": "Reis",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 40,
+          "max_amount": 160,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 250,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Kreuzkümmel",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "kreuzkümmel"
+        }
+      ],
+      "steps": [
+        "Zwiebel anbraten, Tomaten, Bohnen und Gewürze zugeben, 10 Minuten köcheln.",
+        "Mit Reis servieren."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Kidneybohnen (Dose)",
+        "Reis",
+        "Passierte Tomaten"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a12",
+      "name": "Hüttenkäse-Pfannkuchen",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 20,
+      "calories": 480,
+      "protein": 32,
+      "carbs": 40,
+      "fat": 20,
+      "fiber": 5,
+      "iron": 2.5,
+      "vitc": 6,
+      "calcium": 300,
+      "price": 1.6,
+      "allergens": [
+        "gluten",
+        "ei",
+        "milch"
+      ],
+      "tags": [
+        "warm",
+        "high-protein"
+      ],
+      "emoji": "🥞",
+      "ingredients": [
+        {
+          "name": "Eier",
+          "amount": 3,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 2,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Haferflocken",
+          "amount": 60,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 30,
+          "max_amount": 120,
+          "step": 10,
+          "kcal_per_unit": 3.7,
+          "protein_per_unit": 0.13,
+          "food_id": "haferflocken"
+        },
+        {
+          "name": "Hüttenkäse",
+          "amount": 200,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 400,
+          "step": 25,
+          "kcal_per_unit": 0.98,
+          "protein_per_unit": 0.12,
+          "food_id": "hüttenkäse"
+        },
+        {
+          "name": "Milch",
+          "amount": 100,
+          "unit": "ml",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "milch"
+        }
+      ],
+      "steps": [
+        "Alles zu einem Teig verrühren.",
+        "Pfannkuchen von beiden Seiten goldbraun backen."
+      ],
+      "meal_style": "patty",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Eier",
+        "Haferflocken",
+        "Hüttenkäse"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a13",
+      "name": "Linsensuppe mit Vollkornbrot",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 30,
+      "calories": 520,
+      "protein": 24,
+      "carbs": 70,
+      "fat": 12,
+      "fiber": 13,
+      "iron": 6.0,
+      "vitc": 20,
+      "calcium": 70,
+      "price": 1.3,
+      "allergens": [
+        "gluten"
+      ],
+      "tags": [
+        "warm",
+        "high-protein",
+        "budget",
+        "meal-prep"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Berglinsen",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_protein",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.25,
+          "food_id": "berglinsen"
+        },
+        {
+          "name": "Karotte",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 80,
+          "food_id": "karotte"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Gemüsebrühe",
+          "amount": 750,
+          "unit": "ml",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "gemüsebrühe"
+        },
+        {
+          "name": "Vollkornbrot",
+          "amount": 2,
+          "unit": "Scheiben",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 95,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "vollkornbrot"
+        }
+      ],
+      "steps": [
+        "Gemüse anschwitzen, Linsen und Brühe zugeben, 20 Minuten köcheln.",
+        "Mit Vollkornbrot servieren."
+      ],
+      "meal_style": "soup",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Berglinsen",
+        "Karotte",
+        "Zwiebel"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "a14",
+      "name": "Ofengemüse mit Feta & Kartoffeln",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 40,
+      "calories": 520,
+      "protein": 20,
+      "carbs": 45,
+      "fat": 28,
+      "fiber": 11,
+      "iron": 3.5,
+      "vitc": 70,
+      "calcium": 250,
+      "price": 2.0,
+      "allergens": [
+        "milch"
+      ],
+      "tags": [
+        "warm",
+        "meal-prep"
+      ],
+      "emoji": "🥕",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 300,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 175,
+          "max_amount": 600,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Zucchini",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 200,
+          "food_id": "zucchini"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Feta",
+          "amount": 50,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "feta"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Gemüse und Kartoffeln würfeln, mit Öl mischen, 30 Minuten bei 200 °C backen.",
+        "Feta darüber bröseln."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Zucchini",
+        "Paprika"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "a15",
+      "name": "Gemüse-Omelett",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 15,
+      "calories": 460,
+      "protein": 30,
+      "carbs": 15,
+      "fat": 30,
+      "fiber": 5,
+      "iron": 2.5,
+      "vitc": 40,
+      "calcium": 180,
+      "price": 1.8,
+      "allergens": [
+        "ei",
+        "milch"
+      ],
+      "tags": [
+        "warm",
+        "schnell",
+        "high-protein",
+        "low-carb"
+      ],
+      "emoji": "🍳",
+      "ingredients": [
+        {
+          "name": "Eier",
+          "amount": 3,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 2,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Spinat",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "spinat"
+        },
+        {
+          "name": "Tomate",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "tomate"
+        },
+        {
+          "name": "Geriebener Käse",
+          "amount": 20,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "geriebener käse"
+        }
+      ],
+      "steps": [
+        "Gemüse in der Pfanne andünsten.",
+        "Verquirlte Eier darübergießen, Käse streuen, stocken lassen."
+      ],
+      "meal_style": "egg_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Eier",
+        "Spinat",
+        "Tomate"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a16",
+      "name": "Kichererbsen-Pfanne mit Spinat",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 20,
+      "calories": 500,
+      "protein": 25,
+      "carbs": 55,
+      "fat": 16,
+      "fiber": 13,
+      "iron": 5.0,
+      "vitc": 30,
+      "calcium": 130,
+      "price": 1.5,
+      "allergens": [],
+      "tags": [
+        "warm",
+        "schnell",
+        "high-protein",
+        "high-fiber"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Kichererbsen (Dose)",
+          "amount": 240,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 120.0,
+          "max_amount": 480.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.2083333333333333,
+          "protein_per_unit": 0.06666666666666667,
+          "food_id": "kichererbsen (dose)"
+        },
+        {
+          "name": "Spinat",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "spinat"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 200,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Kreuzkümmel",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "kreuzkümmel"
+        }
+      ],
+      "steps": [
+        "Zwiebel anbraten, Tomaten und Kichererbsen zugeben, 10 Minuten köcheln.",
+        "Spinat unterheben."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Kichererbsen (Dose)",
+        "Spinat",
+        "Passierte Tomaten"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a17",
+      "name": "Nudelpfanne mit Thunfisch & Tomaten",
+      "meal": "dinner",
+      "diet": "pescetarisch",
+      "time": 20,
+      "calories": 600,
+      "protein": 35,
+      "carbs": 70,
+      "fat": 15,
+      "fiber": 8,
+      "iron": 3.5,
+      "vitc": 25,
+      "calcium": 100,
+      "price": 1.9,
+      "allergens": [
+        "gluten",
+        "fisch"
+      ],
+      "tags": [
+        "warm",
+        "schnell",
+        "high-protein"
+      ],
+      "emoji": "🍝",
+      "ingredients": [
+        {
+          "name": "Nudeln",
+          "amount": 110,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 220,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "nudeln"
+        },
+        {
+          "name": "Thunfisch (Dose)",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 150,
+          "max_amount": 300,
+          "step": 150,
+          "kcal_per_unit": 0.8666666666666667,
+          "protein_per_unit": 0.19333333333333333,
+          "food_id": "thunfisch (dose)"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 250,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Knoblauch",
+          "amount": 1,
+          "unit": "Zehe",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "knoblauch"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Nudeln kochen.",
+        "Knoblauch und Tomatensoße kurz köcheln, Thunfisch unterheben, mit Nudeln mischen."
+      ],
+      "meal_style": "pasta",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Nudeln",
+        "Thunfisch (Dose)",
+        "Passierte Tomaten"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "a18",
+      "name": "Skyr-Dip mit Ofenkartoffeln",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 40,
+      "calories": 500,
+      "protein": 28,
+      "carbs": 55,
+      "fat": 15,
+      "fiber": 8,
+      "iron": 2.5,
+      "vitc": 45,
+      "calcium": 320,
+      "price": 1.6,
+      "allergens": [
+        "milch"
+      ],
+      "tags": [
+        "warm",
+        "high-protein"
+      ],
+      "emoji": "🥔",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 400,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 225,
+          "max_amount": 800,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Skyr",
+          "amount": 200,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 400,
+          "step": 25,
+          "kcal_per_unit": 0.63,
+          "protein_per_unit": 0.11,
+          "food_id": "skyr"
+        },
+        {
+          "name": "Knoblauch",
+          "amount": 1,
+          "unit": "Zehe",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "knoblauch"
+        },
+        {
+          "name": "Paprikapulver",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "paprikapulver"
+        }
+      ],
+      "steps": [
+        "Kartoffeln spalten, mit Öl und Paprikapulver mischen, 30 Minuten backen.",
+        "Skyr mit Knoblauch verrühren, dazu servieren."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Skyr",
+        "Knoblauch"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_breakfast_1",
+      "name": "Frühstücks-Burrito mit Ei und Bohnen",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 15,
+      "calories": 480,
+      "protein": 26,
+      "price": 1.7,
+      "allergens": [],
+      "tags": [
+        "schnell"
+      ],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Wraps",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1.0,
+          "max_amount": 2,
+          "step": 1,
+          "kcal_per_unit": 160,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "wraps"
+        },
+        {
+          "name": "Eier",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Kidneybohnen (Dose)",
+          "amount": 60.0,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 60.0,
+          "max_amount": 120.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.0833333333333333,
+          "protein_per_unit": 0.07083333333333333,
+          "food_id": "kidneybohnen (dose)"
+        },
+        {
+          "name": "Paprika",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        }
+      ],
+      "steps": [
+        "Bohnen abspülen und mit gewürfelter Paprika erwärmen.",
+        "Eier in einer Pfanne stocken lassen.",
+        "Alles in den warmen Wrap rollen."
+      ],
+      "meal_style": "wrap",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Wraps",
+        "Eier",
+        "Kidneybohnen (Dose)"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_breakfast_2",
+      "name": "Bananen-Baked-Oats",
+      "meal": "breakfast",
+      "diet": "vegan",
+      "time": 30,
+      "calories": 440,
+      "protein": 13,
+      "price": 0.85,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Haferflocken",
+          "amount": 65,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 40,
+          "max_amount": 130,
+          "step": 10,
+          "kcal_per_unit": 3.7,
+          "protein_per_unit": 0.13,
+          "food_id": "haferflocken"
+        },
+        {
+          "name": "Banane",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "banane"
+        },
+        {
+          "name": "Haferdrink",
+          "amount": 160,
+          "unit": "ml",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "haferdrink"
+        },
+        {
+          "name": "Chiasamen",
+          "amount": 10,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "chiasamen"
+        },
+        {
+          "name": "Zimt",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "zimt"
+        }
+      ],
+      "steps": [
+        "Banane zerdrücken und mit den übrigen Zutaten mischen.",
+        "In einer kleinen Form bei 180 °C backen, bis die Oberfläche fest ist."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Haferflocken",
+        "Banane",
+        "Haferdrink"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_breakfast_3",
+      "name": "Chia-Skyr-Creme mit Beeren",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 10,
+      "calories": 400,
+      "protein": 30,
+      "price": 1.93,
+      "allergens": [],
+      "tags": [
+        "meal-prep",
+        "schnell"
+      ],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Skyr",
+          "amount": 220,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 125,
+          "max_amount": 450,
+          "step": 25,
+          "kcal_per_unit": 0.63,
+          "protein_per_unit": 0.11,
+          "food_id": "skyr"
+        },
+        {
+          "name": "Chiasamen",
+          "amount": 20,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "chiasamen"
+        },
+        {
+          "name": "TK-Beeren",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Gefrierschrank",
+          "role": "fixed_fruit",
+          "food_id": "tk-beeren"
+        },
+        {
+          "name": "Haferdrink",
+          "amount": 70,
+          "unit": "ml",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "haferdrink"
+        },
+        {
+          "name": "Ahornsirup",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "ahornsirup"
+        }
+      ],
+      "steps": [
+        "Chiasamen in Skyr und Haferdrink einrühren und im Kühlschrank quellen lassen.",
+        "Beeren erhitzen, abkühlen lassen und mit Ahornsirup auf die Creme geben."
+      ],
+      "meal_style": "breakfast_bowl",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Skyr",
+        "Chiasamen",
+        "TK-Beeren"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_breakfast_4",
+      "name": "Tofu-Scramble mit Kartoffeln",
+      "meal": "breakfast",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 440,
+      "protein": 27,
+      "price": 2.17,
+      "allergens": [],
+      "tags": [],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Tofu",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 300,
+          "step": 25,
+          "kcal_per_unit": 1.45,
+          "protein_per_unit": 0.15,
+          "food_id": "tofu"
+        },
+        {
+          "name": "Kartoffeln",
+          "amount": 220,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 125,
+          "max_amount": 450,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Kurkuma",
+          "amount": 0.5,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "kurkuma"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Kartoffeln klein würfeln und garen.",
+        "Zwiebel anbraten, Tofu hineinbröseln und mit Kurkuma und den Kartoffeln fertig braten."
+      ],
+      "meal_style": "egg_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Tofu",
+        "Kartoffeln",
+        "Zwiebel"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_breakfast_5",
+      "name": "Erdnuss-Overnight-Oats",
+      "meal": "breakfast",
+      "diet": "vegan",
+      "time": 10,
+      "calories": 475,
+      "protein": 17,
+      "price": 0.65,
+      "allergens": [],
+      "tags": [
+        "meal-prep",
+        "schnell"
+      ],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Haferflocken",
+          "amount": 60,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 40,
+          "max_amount": 120,
+          "step": 10,
+          "kcal_per_unit": 3.7,
+          "protein_per_unit": 0.13,
+          "food_id": "haferflocken"
+        },
+        {
+          "name": "Haferdrink",
+          "amount": 170,
+          "unit": "ml",
+          "storage_category": "Vorratsschrank",
+          "role": "fixed_flavor",
+          "food_id": "haferdrink"
+        },
+        {
+          "name": "Erdnussbutter",
+          "amount": 20,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_fat",
+          "min_amount": 10,
+          "max_amount": 30,
+          "step": 5,
+          "kcal_per_unit": 5.9,
+          "protein_per_unit": 0.25,
+          "food_id": "erdnussbutter"
+        },
+        {
+          "name": "Banane",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "banane"
+        }
+      ],
+      "steps": [
+        "Haferflocken, Haferdrink und Erdnussbutter gründlich verrühren.",
+        "Im Kühlschrank quellen lassen und mit Banane servieren."
+      ],
+      "meal_style": "breakfast_bowl",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Haferflocken",
+        "Haferdrink",
+        "Erdnussbutter"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_breakfast_6",
+      "name": "Spinat-Omelett auf Toast",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 15,
+      "calories": 445,
+      "protein": 28,
+      "price": 2.27,
+      "allergens": [],
+      "tags": [
+        "schnell"
+      ],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Eier",
+          "amount": 3,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 2,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Spinat",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "spinat"
+        },
+        {
+          "name": "Vollkornbrot",
+          "amount": 2,
+          "unit": "Scheiben",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 95,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "vollkornbrot"
+        },
+        {
+          "name": "Butter",
+          "amount": 5,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "butter"
+        }
+      ],
+      "steps": [
+        "Spinat kurz in Butter zusammenfallen lassen.",
+        "Verquirlte Eier darübergeben, vollständig stocken lassen und auf getoastetem Brot servieren."
+      ],
+      "meal_style": "egg_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Eier",
+        "Spinat",
+        "Vollkornbrot"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_breakfast_7",
+      "name": "Apfel-Quark-Pancakes",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 20,
+      "calories": 510,
+      "protein": 35,
+      "price": 1.4,
+      "allergens": [],
+      "tags": [
+        "schnell"
+      ],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Quark",
+          "amount": 160,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 325,
+          "step": 25,
+          "kcal_per_unit": 0.67,
+          "protein_per_unit": 0.12,
+          "food_id": "quark"
+        },
+        {
+          "name": "Mehl",
+          "amount": 55,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 30,
+          "max_amount": 110,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.1,
+          "food_id": "mehl"
+        },
+        {
+          "name": "Eier",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 1.0,
+          "max_amount": 2,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Apfel",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_fruit",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 180,
+          "food_id": "apfel"
+        },
+        {
+          "name": "Butter",
+          "amount": 5,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "butter"
+        }
+      ],
+      "steps": [
+        "Apfel reiben und mit Quark, Mehl und Ei verrühren.",
+        "Kleine Pancakes in Butter von beiden Seiten ausbacken."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Quark",
+        "Mehl",
+        "Eier"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_breakfast_8",
+      "name": "Hüttenkäsetoast mit Tomate und Basilikum",
+      "meal": "breakfast",
+      "diet": "vegetarisch",
+      "time": 10,
+      "calories": 380,
+      "protein": 29,
+      "price": 2.23,
+      "allergens": [],
+      "tags": [
+        "schnell"
+      ],
+      "emoji": "🥣",
+      "ingredients": [
+        {
+          "name": "Hüttenkäse",
+          "amount": 170,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 350,
+          "step": 25,
+          "kcal_per_unit": 0.98,
+          "protein_per_unit": 0.12,
+          "food_id": "hüttenkäse"
+        },
+        {
+          "name": "Vollkornbrot",
+          "amount": 2,
+          "unit": "Scheiben",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 95,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "vollkornbrot"
+        },
+        {
+          "name": "Tomate",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "tomate"
+        },
+        {
+          "name": "Basilikum",
+          "amount": 0.15,
+          "unit": "Bund",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "basilikum"
+        }
+      ],
+      "steps": [
+        "Brot rösten und mit Hüttenkäse bestreichen.",
+        "Tomate fein schneiden und mit Basilikum auf den Toast legen."
+      ],
+      "meal_style": "sandwich",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Hüttenkäse",
+        "Vollkornbrot",
+        "Tomate"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_lunch_1",
+      "name": "Gnocchi-Tomaten-Pfanne",
+      "meal": "lunch",
+      "diet": "vegetarisch",
+      "time": 20,
+      "calories": 650,
+      "protein": 24,
+      "price": 2.02,
+      "allergens": [],
+      "tags": [
+        "schnell"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Hilcona Classica Kartoffel-Gnocchi",
+          "amount": 230,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 140,
+          "max_amount": 460,
+          "step": 10,
+          "kcal_per_unit": 1.44,
+          "protein_per_unit": 0.029,
+          "food_id": "gnocchi_kartoffel_klassisch"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 170,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Mozzarella",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "mozzarella"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        }
+      ],
+      "steps": [
+        "Gnocchi nach Packung garen.",
+        "Zwiebel anschwitzen, Tomaten einköcheln lassen und mit Gnocchi und Mozzarella vermengen."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Gnocchi",
+        "Passierte Tomaten",
+        "Mozzarella"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_lunch_2",
+      "name": "Kartoffel-Linsen-Curry",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 30,
+      "calories": 635,
+      "protein": 26,
+      "price": 2.07,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 230,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 150,
+          "max_amount": 450,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Rote Linsen",
+          "amount": 85,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_protein",
+          "min_amount": 50,
+          "max_amount": 170,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.25,
+          "food_id": "rote linsen"
+        },
+        {
+          "name": "Kokosmilch",
+          "amount": 95,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_flavor",
+          "food_id": "kokosmilch"
+        },
+        {
+          "name": "Currypulver",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "currypulver"
+        },
+        {
+          "name": "Spinat",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "spinat"
+        }
+      ],
+      "steps": [
+        "Kartoffeln würfeln.",
+        "Mit gespülten Linsen, Kokosmilch, Curry und Wasser weich kochen.",
+        "Spinat zum Schluss unterheben."
+      ],
+      "meal_style": "curry",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Rote Linsen",
+        "Kokosmilch"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_lunch_3",
+      "name": "Kichererbsen-Tomaten-Pasta",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 620,
+      "protein": 26,
+      "price": 1.08,
+      "allergens": [],
+      "tags": [],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Nudeln",
+          "amount": 95,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 190,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "nudeln"
+        },
+        {
+          "name": "Kichererbsen (Dose)",
+          "amount": 120.0,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 60.0,
+          "max_amount": 240.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.2083333333333333,
+          "protein_per_unit": 0.06666666666666667,
+          "food_id": "kichererbsen (dose)"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 180,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Knoblauch",
+          "amount": 1,
+          "unit": "Zehe",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "knoblauch"
+        }
+      ],
+      "steps": [
+        "Nudeln garen.",
+        "Knoblauch sanft erhitzen, Tomaten und abgespülte Kichererbsen einkochen und mit der Pasta mischen."
+      ],
+      "meal_style": "pasta",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Nudeln",
+        "Kichererbsen (Dose)",
+        "Passierte Tomaten"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_lunch_4",
+      "name": "Bulgur-Bowl mit Feta",
+      "meal": "lunch",
+      "diet": "vegetarisch",
+      "time": 20,
+      "calories": 570,
+      "protein": 26,
+      "price": 2.58,
+      "allergens": [],
+      "tags": [
+        "meal-prep",
+        "schnell"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Bulgur",
+          "amount": 85,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 50,
+          "max_amount": 170,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "bulgur"
+        },
+        {
+          "name": "Feta",
+          "amount": 85,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "feta"
+        },
+        {
+          "name": "Gurke",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 350,
+          "food_id": "gurke"
+        },
+        {
+          "name": "Tomate",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "tomate"
+        },
+        {
+          "name": "Zitrone",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 90,
+          "food_id": "zitrone"
+        }
+      ],
+      "steps": [
+        "Bulgur garen.",
+        "Gurke und Tomate würfeln und mit Bulgur, zerbröseltem Feta und Zitronensaft mischen."
+      ],
+      "meal_style": "grain_bowl",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Bulgur",
+        "Feta",
+        "Gurke"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_lunch_5",
+      "name": "Süßkartoffel-Bohnen-Pfanne",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 30,
+      "calories": 570,
+      "protein": 22,
+      "price": 2.49,
+      "allergens": [],
+      "tags": [],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Süßkartoffeln",
+          "amount": 280,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 170,
+          "max_amount": 560,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "süsskartoffeln"
+        },
+        {
+          "name": "Kidneybohnen (Dose)",
+          "amount": 156.0,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 120.0,
+          "max_amount": 300.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.0833333333333333,
+          "protein_per_unit": 0.07083333333333333,
+          "food_id": "kidneybohnen (dose)"
+        },
+        {
+          "name": "Paprika",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Süßkartoffeln klein würfeln und in Öl mit etwas Wasser zugedeckt garen.",
+        "Paprika und abgespülte Bohnen hinzufügen und durchwärmen."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Süßkartoffeln",
+        "Kidneybohnen (Dose)",
+        "Paprika"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_lunch_6",
+      "name": "Kartoffel-Brokkoli-Auflauf",
+      "meal": "lunch",
+      "diet": "vegetarisch",
+      "time": 40,
+      "calories": 625,
+      "protein": 32,
+      "price": 2.28,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 300,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 175,
+          "max_amount": 600,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Brokkoli",
+          "amount": 180,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "brokkoli"
+        },
+        {
+          "name": "Geriebener Käse",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "geriebener käse"
+        },
+        {
+          "name": "Milch",
+          "amount": 100,
+          "unit": "ml",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "milch"
+        }
+      ],
+      "steps": [
+        "Kartoffelscheiben und Brokkoli vorgaren.",
+        "In die Form geben, Milch angießen, mit Käse bestreuen und bei 200 °C überbacken."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Brokkoli",
+        "Geriebener Käse"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_lunch_7",
+      "name": "Thunfisch-Wrap mit Salat",
+      "meal": "lunch",
+      "diet": "pescetarisch",
+      "time": 12,
+      "calories": 560,
+      "protein": 39,
+      "price": 3.52,
+      "allergens": [],
+      "tags": [
+        "schnell"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Wraps",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 160,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "wraps"
+        },
+        {
+          "name": "Thunfisch (Dose)",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 150.0,
+          "max_amount": 300,
+          "step": 150,
+          "kcal_per_unit": 0.8666666666666667,
+          "protein_per_unit": 0.19333333333333333,
+          "food_id": "thunfisch (dose)"
+        },
+        {
+          "name": "Salat",
+          "amount": 60,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "salat"
+        },
+        {
+          "name": "Naturjoghurt",
+          "amount": 55,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 25,
+          "max_amount": 100,
+          "step": 25,
+          "kcal_per_unit": 0.62,
+          "protein_per_unit": 0.036,
+          "food_id": "naturjoghurt"
+        },
+        {
+          "name": "Gurke",
+          "amount": 0.25,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 350,
+          "food_id": "gurke"
+        }
+      ],
+      "steps": [
+        "Thunfisch abtropfen und mit Joghurt mischen.",
+        "Salat und Gurke in warme Wraps legen, Thunfisch daraufgeben und einrollen."
+      ],
+      "meal_style": "wrap",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Wraps",
+        "Thunfisch (Dose)",
+        "Salat"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_lunch_8",
+      "name": "Linsen-Kokos-Suppe",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 30,
+      "calories": 630,
+      "protein": 28,
+      "price": 1.98,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Rote Linsen",
+          "amount": 95,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_protein",
+          "min_amount": 60,
+          "max_amount": 190,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.25,
+          "food_id": "rote linsen"
+        },
+        {
+          "name": "Kokosmilch",
+          "amount": 120,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_flavor",
+          "food_id": "kokosmilch"
+        },
+        {
+          "name": "Karotte",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 80,
+          "food_id": "karotte"
+        },
+        {
+          "name": "Gemüsebrühe",
+          "amount": 300,
+          "unit": "ml",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "gemüsebrühe"
+        },
+        {
+          "name": "Currypulver",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "currypulver"
+        }
+      ],
+      "steps": [
+        "Karotte klein würfeln.",
+        "Mit abgespülten Linsen, Brühe und Curry gar kochen, Kokosmilch dazugeben und nach Wunsch pürieren."
+      ],
+      "meal_style": "soup",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Rote Linsen",
+        "Kokosmilch",
+        "Karotte"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_lunch_9",
+      "name": "Reis-Bohnen-Pfanne",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 625,
+      "protein": 23,
+      "price": 1.18,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Reis",
+          "amount": 95,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 190,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Kidneybohnen (Dose)",
+          "amount": 132.0,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 60.0,
+          "max_amount": 240.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.0833333333333333,
+          "protein_per_unit": 0.07083333333333333,
+          "food_id": "kidneybohnen (dose)"
+        },
+        {
+          "name": "Mais (Dose)",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "mais (dose)"
+        },
+        {
+          "name": "Paprikapulver",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "paprikapulver"
+        }
+      ],
+      "steps": [
+        "Reis garen.",
+        "Bohnen und Mais abtropfen lassen, mit Paprikapulver erhitzen und den gegarten Reis dazugeben."
+      ],
+      "meal_style": "grain_bowl",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Reis",
+        "Kidneybohnen (Dose)",
+        "Mais (Dose)"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_lunch_10",
+      "name": "Nudeln mit Spinat und Feta",
+      "meal": "lunch",
+      "diet": "vegetarisch",
+      "time": 20,
+      "calories": 640,
+      "protein": 29,
+      "price": 3.02,
+      "allergens": [],
+      "tags": [
+        "schnell"
+      ],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Nudeln",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "nudeln"
+        },
+        {
+          "name": "Spinat",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "spinat"
+        },
+        {
+          "name": "Feta",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "feta"
+        },
+        {
+          "name": "Knoblauch",
+          "amount": 1,
+          "unit": "Zehe",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "knoblauch"
+        }
+      ],
+      "steps": [
+        "Nudeln kochen.",
+        "Spinat mit Knoblauch zusammenfallen lassen, etwas Nudelwasser hinzufügen und Feta unter die Pasta bröseln."
+      ],
+      "meal_style": "pasta",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Nudeln",
+        "Spinat",
+        "Feta"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_lunch_11",
+      "name": "Brokkoli-Tofu-Reis aus der Pfanne",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 700,
+      "protein": 36,
+      "price": 2.74,
+      "allergens": [],
+      "tags": [],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Reis",
+          "amount": 85,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 50,
+          "max_amount": 170,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Tofu",
+          "amount": 160,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 325,
+          "step": 25,
+          "kcal_per_unit": 1.45,
+          "protein_per_unit": 0.15,
+          "food_id": "tofu"
+        },
+        {
+          "name": "Brokkoli",
+          "amount": 180,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "brokkoli"
+        },
+        {
+          "name": "Sojasauce",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "sojasauce"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Reis garen.",
+        "Tofu würfeln und in Öl braten, Brokkoli dazugeben.",
+        "Mit Sojasauce ablöschen und den Reis untermischen."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Reis",
+        "Tofu",
+        "Brokkoli"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_lunch_12",
+      "name": "Zitronen-Kichererbsen-Kartoffelsalat",
+      "meal": "lunch",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 595,
+      "protein": 25,
+      "price": 2.08,
+      "allergens": [],
+      "tags": [],
+      "emoji": "🍲",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 300,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 175,
+          "max_amount": 600,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Kichererbsen (Dose)",
+          "amount": 156.0,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 120.0,
+          "max_amount": 300.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.2083333333333333,
+          "protein_per_unit": 0.06666666666666667,
+          "food_id": "kichererbsen (dose)"
+        },
+        {
+          "name": "Gurke",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 350,
+          "food_id": "gurke"
+        },
+        {
+          "name": "Zitrone",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 90,
+          "food_id": "zitrone"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Kartoffeln kochen und in Stücke schneiden.",
+        "Mit abgespülten Kichererbsen, Gurke, Zitronensaft und Öl vermengen."
+      ],
+      "meal_style": "salad",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Kichererbsen (Dose)",
+        "Gurke"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_dinner_1",
+      "name": "Gemüse-Lasagne mit Linsen",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 50,
+      "calories": 730,
+      "protein": 39,
+      "price": 2.26,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Lasagneplatten",
+          "amount": 90,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 50,
+          "max_amount": 180,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "lasagneplatten"
+        },
+        {
+          "name": "Rote Linsen",
+          "amount": 70,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_protein",
+          "min_amount": 40,
+          "max_amount": 140,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.25,
+          "food_id": "rote linsen"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 240,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Zucchini",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 200,
+          "food_id": "zucchini"
+        },
+        {
+          "name": "Mozzarella",
+          "amount": 55,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "mozzarella"
+        }
+      ],
+      "steps": [
+        "Linsen in der Tomatensauce vorgaren und Zucchini zugeben.",
+        "Mit den Lasagneplatten schichten und mit Mozzarella backen, bis die Platten weich sind."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Lasagneplatten",
+        "Rote Linsen",
+        "Passierte Tomaten"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_dinner_2",
+      "name": "Kartoffel-Spinat-Auflauf",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 40,
+      "calories": 590,
+      "protein": 32,
+      "price": 3.87,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 300,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 175,
+          "max_amount": 600,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Spinat",
+          "amount": 160,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "spinat"
+        },
+        {
+          "name": "Eier",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Feta",
+          "amount": 70,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "feta"
+        },
+        {
+          "name": "Milch",
+          "amount": 70,
+          "unit": "ml",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "milch"
+        }
+      ],
+      "steps": [
+        "Kartoffelscheiben vorgaren und mit Spinat einschichten.",
+        "Ei und Milch darübergeben, Feta aufstreuen und bei 190 °C backen, bis die Eiermasse fest ist."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Spinat",
+        "Eier"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_dinner_3",
+      "name": "Reisnudel-Pfanne mit Tofu",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 670,
+      "protein": 34,
+      "price": 3.13,
+      "allergens": [],
+      "tags": [],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Reisnudeln",
+          "amount": 95,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 190,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "reisnudeln"
+        },
+        {
+          "name": "Tofu",
+          "amount": 180,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 350,
+          "step": 25,
+          "kcal_per_unit": 1.45,
+          "protein_per_unit": 0.15,
+          "food_id": "tofu"
+        },
+        {
+          "name": "TK-Gemüse",
+          "amount": 170,
+          "unit": "g",
+          "storage_category": "Gefrierschrank",
+          "role": "fixed_vegetable",
+          "food_id": "tk-gemüse"
+        },
+        {
+          "name": "Sojasauce",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "sojasauce"
+        }
+      ],
+      "steps": [
+        "Reisnudeln nach Packung zubereiten.",
+        "Tofu und Gemüse kräftig anbraten, Nudeln hinzufügen und mit Sojasauce würzen."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Reisnudeln",
+        "Tofu",
+        "TK-Gemüse"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_dinner_4",
+      "name": "Bohnen-Reis-Burrito",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 30,
+      "calories": 690,
+      "protein": 23,
+      "price": 2.18,
+      "allergens": [],
+      "tags": [],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Wraps",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 160,
+          "protein_per_unit": 4,
+          "rounding_type": "whole",
+          "food_id": "wraps"
+        },
+        {
+          "name": "Reis",
+          "amount": 55,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 30,
+          "max_amount": 110,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Kidneybohnen (Dose)",
+          "amount": 120.0,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 60.0,
+          "max_amount": 240.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.0833333333333333,
+          "protein_per_unit": 0.07083333333333333,
+          "food_id": "kidneybohnen (dose)"
+        },
+        {
+          "name": "Paprika",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Tomate",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "tomate"
+        }
+      ],
+      "steps": [
+        "Reis garen, Bohnen und Paprika in der Pfanne erhitzen.",
+        "Mit gewürfelter Tomate und Reis in Wraps füllen."
+      ],
+      "meal_style": "wrap",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Wraps",
+        "Reis",
+        "Kidneybohnen (Dose)"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_dinner_5",
+      "name": "Thunfisch-Kartoffel-Auflauf",
+      "meal": "dinner",
+      "diet": "pescetarisch",
+      "time": 40,
+      "calories": 630,
+      "protein": 48,
+      "price": 3.37,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "amount": 320,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 200,
+          "max_amount": 650,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Thunfisch (Dose)",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 150.0,
+          "max_amount": 300,
+          "step": 150,
+          "kcal_per_unit": 0.8666666666666667,
+          "protein_per_unit": 0.19333333333333333,
+          "food_id": "thunfisch (dose)"
+        },
+        {
+          "name": "Milch",
+          "amount": 130,
+          "unit": "ml",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "milch"
+        },
+        {
+          "name": "Geriebener Käse",
+          "amount": 60,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "geriebener käse"
+        }
+      ],
+      "steps": [
+        "Kartoffeln vorgaren und mit abgetropftem Thunfisch in eine Form schichten.",
+        "Milch zugeben, mit Käse bestreuen und goldbraun backen."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Kartoffeln",
+        "Thunfisch (Dose)",
+        "Milch"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_dinner_6",
+      "name": "Gnocchi-Spinat-Pfanne",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 20,
+      "calories": 630,
+      "protein": 25,
+      "price": 3.39,
+      "allergens": [],
+      "tags": [
+        "schnell"
+      ],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Hilcona Classica Kartoffel-Gnocchi",
+          "amount": 240,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 140,
+          "max_amount": 480,
+          "step": 10,
+          "kcal_per_unit": 1.44,
+          "protein_per_unit": 0.029,
+          "food_id": "gnocchi_kartoffel_klassisch"
+        },
+        {
+          "name": "Spinat",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "spinat"
+        },
+        {
+          "name": "Feta",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "feta"
+        },
+        {
+          "name": "Knoblauch",
+          "amount": 1,
+          "unit": "Zehe",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "knoblauch"
+        }
+      ],
+      "steps": [
+        "Gnocchi garen und abtropfen lassen.",
+        "Spinat und Knoblauch in einer Pfanne erhitzen, Gnocchi hinzufügen und Feta darüberbröseln."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Gnocchi",
+        "Spinat",
+        "Feta"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_dinner_7",
+      "name": "Gemüse-Quiche mit Brokkoli",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 50,
+      "calories": 690,
+      "protein": 34,
+      "price": 2.24,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Mehl",
+          "amount": 85,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 50,
+          "max_amount": 170,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.1,
+          "food_id": "mehl"
+        },
+        {
+          "name": "Butter",
+          "amount": 25,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "butter"
+        },
+        {
+          "name": "Eier",
+          "amount": 2,
+          "unit": "St.",
+          "storage_category": "Kühlschrank",
+          "role": "discrete_protein",
+          "min_amount": 1,
+          "max_amount": 4,
+          "step": 1,
+          "kcal_per_unit": 78,
+          "protein_per_unit": 6.3,
+          "rounding_type": "whole",
+          "food_id": "eier"
+        },
+        {
+          "name": "Milch",
+          "amount": 100,
+          "unit": "ml",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "milch"
+        },
+        {
+          "name": "Brokkoli",
+          "amount": 160,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "brokkoli"
+        },
+        {
+          "name": "Geriebener Käse",
+          "amount": 45,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "geriebener käse"
+        }
+      ],
+      "steps": [
+        "Mehl und Butter mit wenig kaltem Wasser verkneten und in eine kleine Form drücken.",
+        "Brokkoli vorgaren.",
+        "Mit Ei, Milch und Käse füllen und bei 190 °C backen, bis die Füllung fest ist."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Mehl",
+        "Butter",
+        "Eier"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_dinner_8",
+      "name": "Hähnchen-Reis-Pfanne",
+      "meal": "dinner",
+      "diet": "omnivor",
+      "time": 30,
+      "calories": 665,
+      "protein": 51,
+      "price": 3.64,
+      "allergens": [],
+      "tags": [],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Hähnchenbrust",
+          "amount": 180,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 350,
+          "step": 25,
+          "kcal_per_unit": 1.2,
+          "protein_per_unit": 0.23,
+          "food_id": "hähnchenbrust"
+        },
+        {
+          "name": "Reis",
+          "amount": 95,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 190,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        },
+        {
+          "name": "Paprikapulver",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "paprikapulver"
+        }
+      ],
+      "steps": [
+        "Reis garen.",
+        "Hähnchen würfeln und in einer separaten Pfanne vollständig durchgaren.",
+        "Paprika mitbraten und den Reis unterheben."
+      ],
+      "meal_style": "pan_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Hähnchenbrust",
+        "Reis",
+        "Paprika"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_dinner_9",
+      "name": "Veganes Erdnuss-Curry",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 740,
+      "protein": 35,
+      "price": 2.76,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Tofu",
+          "amount": 160,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "adjustable_protein",
+          "min_amount": 100,
+          "max_amount": 325,
+          "step": 25,
+          "kcal_per_unit": 1.45,
+          "protein_per_unit": 0.15,
+          "food_id": "tofu"
+        },
+        {
+          "name": "Reis",
+          "amount": 80,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 50,
+          "max_amount": 160,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.07,
+          "food_id": "reis"
+        },
+        {
+          "name": "Erdnussbutter",
+          "amount": 25,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_fat",
+          "min_amount": 15,
+          "max_amount": 40,
+          "step": 5,
+          "kcal_per_unit": 5.9,
+          "protein_per_unit": 0.25,
+          "food_id": "erdnussbutter"
+        },
+        {
+          "name": "Kokosmilch",
+          "amount": 80,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_flavor",
+          "food_id": "kokosmilch"
+        },
+        {
+          "name": "TK-Gemüse",
+          "amount": 150,
+          "unit": "g",
+          "storage_category": "Gefrierschrank",
+          "role": "fixed_vegetable",
+          "food_id": "tk-gemüse"
+        },
+        {
+          "name": "Currypulver",
+          "amount": 1,
+          "unit": "TL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "currypulver"
+        }
+      ],
+      "steps": [
+        "Reis kochen.",
+        "Tofu und Gemüse anbraten.",
+        "Erdnussbutter, Kokosmilch und Curry verrühren, erhitzen und zum Reis servieren."
+      ],
+      "meal_style": "curry",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Tofu",
+        "Reis",
+        "Erdnussbutter"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_dinner_10",
+      "name": "Linsen-Frikadellen mit Kartoffeln",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 35,
+      "calories": 680,
+      "protein": 31,
+      "price": 1.29,
+      "allergens": [],
+      "tags": [],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Rote Linsen",
+          "amount": 90,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_protein",
+          "min_amount": 50,
+          "max_amount": 180,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.25,
+          "food_id": "rote linsen"
+        },
+        {
+          "name": "Haferflocken",
+          "amount": 35,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 20,
+          "max_amount": 70,
+          "step": 10,
+          "kcal_per_unit": 3.7,
+          "protein_per_unit": 0.13,
+          "food_id": "haferflocken"
+        },
+        {
+          "name": "Kartoffeln",
+          "amount": 260,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 150,
+          "max_amount": 525,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Zwiebel",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 100,
+          "food_id": "zwiebel"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Linsen weich kochen und gründlich abtropfen lassen.",
+        "Mit Haferflocken und fein gehackter Zwiebel zu Bratlingen formen und in Öl braten.",
+        "Dazu Kartoffeln kochen."
+      ],
+      "meal_style": "potato_dish",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Rote Linsen",
+        "Haferflocken",
+        "Kartoffeln"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_dinner_11",
+      "name": "Ofengemüse mit Hummus",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 35,
+      "calories": 610,
+      "protein": 22,
+      "price": 3.11,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Süßkartoffeln",
+          "amount": 230,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 140,
+          "max_amount": 460,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "süsskartoffeln"
+        },
+        {
+          "name": "Paprika",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Zucchini",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 200,
+          "food_id": "zucchini"
+        },
+        {
+          "name": "Hummus",
+          "amount": 5,
+          "unit": "EL",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "hummus"
+        },
+        {
+          "name": "Kichererbsen (Dose)",
+          "amount": 84.0,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 60.0,
+          "max_amount": 180.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.2083333333333333,
+          "protein_per_unit": 0.06666666666666667,
+          "food_id": "kichererbsen (dose)"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Gemüse klein schneiden, mit den abgetropften Kichererbsen und Öl vermengen und bei 200 °C weich rösten.",
+        "Mit Hummus servieren."
+      ],
+      "meal_style": "oven_dish",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Süßkartoffeln",
+        "Paprika",
+        "Zucchini"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_dinner_12",
+      "name": "Pasta mit Spinat, Tomate und Feta",
+      "meal": "dinner",
+      "diet": "vegetarisch",
+      "time": 25,
+      "calories": 670,
+      "protein": 30,
+      "price": 3.32,
+      "allergens": [],
+      "tags": [],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Nudeln",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "nudeln"
+        },
+        {
+          "name": "Spinat",
+          "amount": 130,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "food_id": "spinat"
+        },
+        {
+          "name": "Tomate",
+          "amount": 1,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 120,
+          "food_id": "tomate"
+        },
+        {
+          "name": "Feta",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Kühlschrank",
+          "role": "fixed_flavor",
+          "food_id": "feta"
+        },
+        {
+          "name": "Knoblauch",
+          "amount": 1,
+          "unit": "Zehe",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_flavor",
+          "food_id": "knoblauch"
+        }
+      ],
+      "steps": [
+        "Nudeln kochen.",
+        "Knoblauch und Tomate kurz anschwitzen und Spinat zugeben.",
+        "Feta unter die Pasta heben."
+      ],
+      "meal_style": "pasta",
+      "meal_prep_suitable": false,
+      "main_ingredients": [
+        "Nudeln",
+        "Spinat",
+        "Tomate"
+      ],
+      "storage_days": 0,
+      "max_prep_portions": 1
+    },
+    {
+      "id": "v06_dinner_13",
+      "name": "Bulgurpfanne mit Kichererbsen und Gemüse",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 25,
+      "calories": 640,
+      "protein": 25,
+      "price": 1.91,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Bulgur",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_carbs",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.55,
+          "protein_per_unit": 0.12,
+          "food_id": "bulgur"
+        },
+        {
+          "name": "Kichererbsen (Dose)",
+          "amount": 120.0,
+          "unit": "g",
+          "storage_category": "Konserven",
+          "role": "adjustable_protein",
+          "min_amount": 60.0,
+          "max_amount": 240.0,
+          "step": 60.0,
+          "kcal_per_unit": 1.2083333333333333,
+          "protein_per_unit": 0.06666666666666667,
+          "food_id": "kichererbsen (dose)"
+        },
+        {
+          "name": "Paprika",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 150,
+          "food_id": "paprika"
+        },
+        {
+          "name": "Zucchini",
+          "amount": 0.5,
+          "unit": "St.",
+          "storage_category": "Obst & Gemüse",
+          "role": "fixed_vegetable",
+          "rounding_type": "half_piece",
+          "estimated_grams_per_piece": 200,
+          "food_id": "zucchini"
+        },
+        {
+          "name": "Olivenöl",
+          "amount": 1,
+          "unit": "EL",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "adjustable_fat",
+          "min_amount": 0.5,
+          "max_amount": 1.5,
+          "step": 0.5,
+          "kcal_per_unit": 122,
+          "protein_per_unit": 0,
+          "food_id": "olivenöl"
+        }
+      ],
+      "steps": [
+        "Bulgur garen.",
+        "Paprika und Zucchini in Öl braten und Kichererbsen erwärmen.",
+        "Bulgur unterheben."
+      ],
+      "meal_style": "grain_bowl",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Bulgur",
+        "Kichererbsen (Dose)",
+        "Paprika"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    },
+    {
+      "id": "v06_dinner_14",
+      "name": "Tomaten-Linsen-Suppe mit Kartoffeln",
+      "meal": "dinner",
+      "diet": "vegan",
+      "time": 30,
+      "calories": 610,
+      "protein": 31,
+      "price": 1.99,
+      "allergens": [],
+      "tags": [
+        "meal-prep"
+      ],
+      "emoji": "🍽️",
+      "ingredients": [
+        {
+          "name": "Rote Linsen",
+          "amount": 100,
+          "unit": "g",
+          "storage_category": "Vorratsschrank",
+          "role": "adjustable_protein",
+          "min_amount": 60,
+          "max_amount": 200,
+          "step": 10,
+          "kcal_per_unit": 3.5,
+          "protein_per_unit": 0.25,
+          "food_id": "rote linsen"
+        },
+        {
+          "name": "Kartoffeln",
+          "amount": 210,
+          "unit": "g",
+          "storage_category": "Obst & Gemüse",
+          "role": "adjustable_carbs",
+          "min_amount": 125,
+          "max_amount": 425,
+          "step": 25,
+          "kcal_per_unit": 0.77,
+          "protein_per_unit": 0.02,
+          "food_id": "kartoffeln"
+        },
+        {
+          "name": "Passierte Tomaten",
+          "amount": 200,
+          "unit": "ml",
+          "storage_category": "Konserven",
+          "role": "fixed_vegetable",
+          "food_id": "passierte tomaten"
+        },
+        {
+          "name": "Gemüsebrühe",
+          "amount": 300,
+          "unit": "ml",
+          "storage_category": "Gewürze & Sonstiges",
+          "role": "fixed_flavor",
+          "food_id": "gemüsebrühe"
+        }
+      ],
+      "steps": [
+        "Kartoffeln würfeln und Linsen abspülen.",
+        "Mit Tomaten und Brühe aufkochen und bei kleiner Hitze garen."
+      ],
+      "meal_style": "soup",
+      "meal_prep_suitable": true,
+      "main_ingredients": [
+        "Rote Linsen",
+        "Kartoffeln",
+        "Passierte Tomaten"
+      ],
+      "storage_days": 2,
+      "max_prep_portions": 4
+    }
+  ]
+}

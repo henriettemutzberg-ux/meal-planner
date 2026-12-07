@@ -1,0 +1,20 @@
+Healthy Meal Planner – Teamtest
+
+1. ZIP speichern und vollständig entpacken.
+2. Python 3 muss installiert sein. Beim ersten Start ist Internet nötig.
+3. Windows: Im entpackten Ordner „Start Windows.bat“ doppelklicken.
+   Mac: „Start Mac.command“ doppelklicken. Falls die Datei nicht startet,
+   Terminal öffnen, bash und ein Leerzeichen tippen, die Datei ins Terminal
+   ziehen und Enter drücken.
+4. Die App öffnet sich im Browser. Falls kein Tab aufgeht, die Adresse
+   „Local URL“ aus dem Startfenster in den Browser kopieren.
+   Das Startfenster offen lassen. Beenden mit Strg+C bzw. Ctrl+C.
+
+Testet unterschiedliche Fälle, z. B. Einzelgericht, Wochenplan, kleines
+Budget, Rezept tauschen, Einkaufsliste oder Vorrat. Auf Wunsch auch das
+Fenster schmal ziehen und die Bedienung prüfen. Jede Kopie startet mit
+einem leeren Testvorrat. Fehler bitte mit Eingaben, Klickfolge, erwartetem
+und tatsächlichem Ergebnis melden. Ein Screenshot hilft.
+
+Bekannter Stand: Bei aktiven Allergenausschlüssen kann der Entwurf wegen
+fehlender geprüfter Produktangaben derzeit keinen vollständigen Plan anbieten.
