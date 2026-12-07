@@ -16,7 +16,7 @@ except ImportError:
     import msvcrt
     fcntl = None
 
-DATA = Path(__file__).parent / "data"
+DATA = Path(__file__).parent 
 with (DATA / "foods.json").open(encoding="utf-8") as file:
     foods = json.load(file)["foods"]
 with (DATA / "products.json").open(encoding="utf-8") as file:
